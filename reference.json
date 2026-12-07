@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T06:10:07-06:00",
+  "fetched": "2026-12-07T06:10:10-06:00",
   "scale": "BenchLM and Hugging Face each keep their own score. A fraction sitting on a percent board is turned into points first. Repeated rows for one name are averaged, and so are the benchmarks in one category. The composite is the average of the scores that were present. The split is the distance between the highest and the lowest of those scores. This is not a Night Grade night.",
   "categories": [
     "coding",
@@ -8308,8 +8308,8 @@
       },
       "price": {
         "id": "z-ai/glm-5.3-flash",
-        "input": 0.15,
-        "output": 0.5,
+        "input": 0.0356,
+        "output": 0.0815,
         "free_route": false
       },
       "listed": "2026-08-26"
@@ -8457,8 +8457,8 @@
       },
       "price": {
         "id": "qwen/qwen3.6-35b-a3b",
-        "input": 0.113,
-        "output": 0.85,
+        "input": 0.12,
+        "output": 0.9,
         "free_route": false
       },
       "listed": "2026-04-27"
@@ -13952,8 +13952,8 @@
       },
       "price": {
         "id": "google/gemma-4-26b-a4b-it",
-        "input": 0.0675,
-        "output": 0.225,
+        "input": 0.09,
+        "output": 0.3,
         "free_route": true
       },
       "listed": "2026-04-03"
@@ -14684,7 +14684,7 @@
       "price": {
         "id": "google/gemma-3-27b-it",
         "input": 0.08,
-        "output": 0.45,
+        "output": 0.16,
         "free_route": false
       },
       "listed": "2025-03-12"
@@ -15797,9 +15797,9 @@
     }
   ],
   "latest": {
-    "name": "GLM-5.4",
-    "date": "2026-12-06",
-    "kind": "arrived"
+    "name": "Qwen4-35B-A3B",
+    "date": "2026-12-04",
+    "kind": "listed"
   },
   "releases": [
     {
@@ -15820,8 +15820,8 @@
       "name": "LingSante 3.1 Air VL",
       "id": "inclusionai/lingsante-3.1-air-vl",
       "listed": "2026-11-26",
-      "input": 0.06,
-      "output": 0.18
+      "input": 0.12,
+      "output": 0.36
     },
     {
       "name": "Ling 3.2 Air",
@@ -15848,8 +15848,8 @@
       "name": "MiMo-V2.6-Flash-MOPD",
       "id": "xiaomi/mimo-v2.6-flash-mopd",
       "listed": "2026-11-23",
-      "input": 0.25,
-      "output": 0.5
+      "input": 0.5,
+      "output": 1
     }
   ]
 }
