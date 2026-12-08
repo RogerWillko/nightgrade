@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T06:10:10-06:00",
+  "fetched": "2026-12-08T06:10:10-06:00",
   "scale": "BenchLM and Hugging Face each keep their own score. A fraction sitting on a percent board is turned into points first. Repeated rows for one name are averaged, and so are the benchmarks in one category. The composite is the average of the scores that were present. The split is the distance between the highest and the lowest of those scores. This is not a Night Grade night.",
   "categories": [
     "coding",
@@ -3294,8 +3294,8 @@
       },
       "price": {
         "id": "openai/gpt-5.6-sol",
-        "input": 5,
-        "output": 30,
+        "input": 5.5,
+        "output": 33,
         "free_route": false
       },
       "listed": "2026-07-09"
@@ -7248,7 +7248,7 @@
       "price": {
         "id": "qwen/qwen3.6-27b",
         "input": 0.25,
-        "output": 2,
+        "output": 2.43,
         "free_route": false
       },
       "listed": "2026-04-27"
@@ -7966,8 +7966,8 @@
       },
       "price": {
         "id": "thinkingmachines/inkling-2-mini",
-        "input": 0.06,
-        "output": 0.24,
+        "input": 0.0248,
+        "output": 0.099,
         "free_route": false
       },
       "listed": "2026-11-21",
@@ -8308,8 +8308,8 @@
       },
       "price": {
         "id": "z-ai/glm-5.3-flash",
-        "input": 0.0356,
-        "output": 0.0815,
+        "input": 0.0399,
+        "output": 0.0784,
         "free_route": false
       },
       "listed": "2026-08-26"
@@ -9500,8 +9500,8 @@
       },
       "price": {
         "id": "qwen/qwen3.7-plus",
-        "input": 0.32,
-        "output": 1.28,
+        "input": 0.2208,
+        "output": 0.8808,
         "free_route": false
       },
       "listed": "2026-06-03"
@@ -10107,8 +10107,8 @@
       },
       "price": {
         "id": "nvidia/nemotron-3-ultra-550b-a55b",
-        "input": 0.5,
-        "output": 2.15,
+        "input": 0.25,
+        "output": 2,
         "free_route": false
       },
       "listed": "2026-06-04"
@@ -13952,8 +13952,8 @@
       },
       "price": {
         "id": "google/gemma-4-26b-a4b-it",
-        "input": 0.09,
-        "output": 0.3,
+        "input": 0.0446,
+        "output": 0.1634,
         "free_route": true
       },
       "listed": "2026-04-03"
@@ -15803,11 +15803,25 @@
   },
   "releases": [
     {
+      "name": "Qwen4 35B A3B (TEE)",
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "listed": "2026-12-04",
+      "input": 0.039,
+      "output": 0.29
+    },
+    {
       "name": "MiniMax M4",
       "id": "minimax/minimax-m4",
       "listed": "2026-12-03",
       "input": 0.8,
       "output": 3.1
+    },
+    {
+      "name": "Amazon Ergo (TEE)",
+      "id": "amazon/ergo-1.0:tee",
+      "listed": "2026-12-01",
+      "input": 0.765,
+      "output": 2.385
     },
     {
       "name": "Amazon Ergo",
@@ -15843,13 +15857,6 @@
       "listed": "2026-11-24",
       "input": 0.01,
       "output": 0.04
-    },
-    {
-      "name": "MiMo-V2.6-Flash-MOPD",
-      "id": "xiaomi/mimo-v2.6-flash-mopd",
-      "listed": "2026-11-23",
-      "input": 0.5,
-      "output": 1
     }
   ]
 }
