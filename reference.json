@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T06:10:07-06:00",
+  "fetched": "2026-12-11T06:10:09-06:00",
   "scale": "BenchLM and Hugging Face each keep their own score. A fraction sitting on a percent board is turned into points first. Repeated rows for one name are averaged, and so are the benchmarks in one category. The composite is the average of the scores that were present. The split is the distance between the highest and the lowest of those scores. This is not a Night Grade night.",
   "categories": [
     "coding",
@@ -13,7 +13,7 @@
       "url": "https://benchlm.ai/api/data/leaderboard",
       "attribution": "https://benchlm.ai",
       "license": "CC BY-NC 4.0",
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "models": 195,
       "metrics": [
         {
@@ -69,13 +69,13 @@
         {
           "id": "cais/hle",
           "category": "reasoning",
-          "rows": 105,
+          "rows": 106,
           "ok": true
         },
         {
           "id": "Idavidrein/gpqa",
           "category": "reasoning",
-          "rows": 133,
+          "rows": 134,
           "ok": true
         },
         {
@@ -129,7 +129,7 @@
           "category": "reasoning",
           "low": 18.6869,
           "high": 94.44,
-          "n": 115,
+          "n": 116,
           "spread": true
         },
         {
@@ -137,7 +137,7 @@
           "category": "reasoning",
           "low": 5.6534,
           "high": 62.5,
-          "n": 73,
+          "n": 74,
           "spread": true
         }
       ]
@@ -147,14 +147,14 @@
       "url": "https://openrouter.ai/api/v1/models",
       "role": "price",
       "unit": "USD per million tokens",
-      "models": 144
+      "models": 145
     },
     "makers": {
       "ok": false,
       "role": "price"
     }
   },
-  "aligned": 51,
+  "aligned": 50,
   "models": [
     {
       "name": "PCL-RSI-lab/Seshat-agent-pro",
@@ -1924,8 +1924,8 @@
       },
       "price": {
         "id": "qwen/qwen3.5-397b-a17b",
-        "input": 0.5,
-        "output": 3.6,
+        "input": 0.45,
+        "output": 3,
         "free_route": false
       },
       "listed": "2026-02-16"
@@ -2909,6 +2909,91 @@
         "split": null
       },
       "first_seen": "2026-10-26"
+    },
+    {
+      "name": "ExclusiveMoviesOfficial/Kimi-K3",
+      "names": [
+        "ExclusiveMoviesOfficial/Kimi-K3"
+      ],
+      "reliability": {
+        "benchlm": 0.0,
+        "huggingface": 0.25
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": null,
+        "huggingface": 74.8,
+        "composite": 74.8,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "price": {
+        "id": "moonshotai/kimi-k3",
+        "input": 0.192,
+        "output": 15.9,
+        "free_route": false
+      },
+      "listed": "2026-07-16",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "name": "moonshotai/Kimi-K3",
+      "names": [
+        "moonshotai/Kimi-K3"
+      ],
+      "reliability": {
+        "benchlm": 0.0,
+        "huggingface": 0.25
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": null,
+        "huggingface": 74.8,
+        "composite": 74.8,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "price": {
+        "id": "moonshotai/kimi-k3",
+        "input": 0.192,
+        "output": 15.9,
+        "free_route": false
+      },
+      "listed": "2026-07-16"
     },
     {
       "name": "Multilingual-Multimodal-NLP/IndustrialCoder",
@@ -4741,8 +4826,8 @@
       },
       "price": {
         "id": "qwen/qwen4-35b-a3b",
-        "input": 0.024,
-        "output": 0.144,
+        "input": 0.06,
+        "output": 0.36,
         "free_route": false
       },
       "listed": "2026-12-04",
@@ -5011,8 +5096,8 @@
       },
       "price": {
         "id": "deepseek/deepseek-v4-pro",
-        "input": 0.8587,
-        "output": 1.5217,
+        "input": 0.786,
+        "output": 1.5581,
         "free_route": false
       },
       "listed": "2026-04-24"
@@ -5058,49 +5143,6 @@
         "free_route": false
       },
       "listed": "2025-02-01"
-    },
-    {
-      "name": "Kimi K3",
-      "names": [
-        "Kimi K3",
-        "moonshotai/Kimi-K3"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.25
-      },
-      "sources_present": 2,
-      "coding": {
-        "benchlm": 64.8,
-        "huggingface": null,
-        "composite": 64.8,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 61.8,
-        "huggingface": 74.8,
-        "composite": 68.3,
-        "split": 13
-      },
-      "knowledge": {
-        "benchlm": 66.3,
-        "huggingface": null,
-        "composite": 66.3,
-        "split": null
-      },
-      "math": {
-        "benchlm": 59.1,
-        "huggingface": null,
-        "composite": 59.1,
-        "split": null
-      },
-      "price": {
-        "id": "moonshotai/kimi-k3",
-        "input": 0.192,
-        "output": 15.9,
-        "free_route": false
-      },
-      "listed": "2026-07-16"
     },
     {
       "name": "Multilingual-Multimodal-NLP/LoopCoder-V2",
@@ -5521,6 +5563,48 @@
         "composite": null,
         "split": null
       }
+    },
+    {
+      "name": "Kimi K3",
+      "names": [
+        "Kimi K3"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 64.8,
+        "huggingface": null,
+        "composite": 64.8,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 61.8,
+        "huggingface": null,
+        "composite": 61.8,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 66.3,
+        "huggingface": null,
+        "composite": 66.3,
+        "split": null
+      },
+      "math": {
+        "benchlm": 59.1,
+        "huggingface": null,
+        "composite": 59.1,
+        "split": null
+      },
+      "price": {
+        "id": "moonshotai/kimi-k3",
+        "input": 0.192,
+        "output": 15.9,
+        "free_route": false
+      },
+      "listed": "2026-07-16"
     },
     {
       "name": "google/diffusiongemma-26B-A4B-it",
@@ -8536,8 +8620,8 @@
       },
       "price": {
         "id": "qwen/qwen3.6-35b-a3b",
-        "input": 0.116,
-        "output": 0.869,
+        "input": 0.113,
+        "output": 0.848,
         "free_route": false
       },
       "listed": "2026-04-27"
@@ -8878,8 +8962,8 @@
       },
       "price": {
         "id": "openai/gpt-oss-20b",
-        "input": 0.03,
-        "output": 0.13,
+        "input": 0.018,
+        "output": 0.09,
         "free_route": false
       },
       "listed": "2025-08-05"
@@ -10636,12 +10720,6 @@
         "huggingface": null,
         "composite": 45.4,
         "split": null
-      },
-      "price": {
-        "id": "prism-ml/ternary-bonsai-2-27b",
-        "input": 0.075,
-        "output": 0.5,
-        "free_route": false
       },
       "listed": "2026-09-18"
     },
@@ -15919,8 +15997,8 @@
     }
   ],
   "latest": {
-    "name": "Amazon Ergo",
-    "date": "2026-12-10",
+    "name": "ExclusiveMoviesOfficial/Kimi-K3",
+    "date": "2026-12-11",
     "kind": "arrived"
   },
   "releases": [
@@ -15951,13 +16029,6 @@
       "listed": "2026-12-01",
       "input": 0.765,
       "output": 2.385
-    },
-    {
-      "name": "LingSante 3.1 Air VL",
-      "id": "inclusionai/lingsante-3.1-air-vl",
-      "listed": "2026-11-26",
-      "input": 0.12,
-      "output": 0.36
     }
   ]
 }
