@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-12T06:10:09-06:00",
+  "fetched": "2026-12-17T06:10:07-06:00",
   "scale": "BenchLM and Hugging Face each keep their own score. A fraction sitting on a percent board is turned into points first. Repeated rows for one name are averaged, and so are the benchmarks in one category. The composite is the average of the scores that were present. The split is the distance between the highest and the lowest of those scores. This is not a Night Grade night.",
   "categories": [
     "coding",
@@ -13,14 +13,14 @@
       "url": "https://benchlm.ai/api/data/leaderboard",
       "attribution": "https://benchlm.ai",
       "license": "CC BY-NC 4.0",
-      "updated": "2026-12-12",
-      "models": 195,
+      "updated": "2026-12-16",
+      "models": 194,
       "metrics": [
         {
           "id": "coding",
           "category": "coding",
-          "low": 28.4,
-          "high": 92.4,
+          "low": 30.0,
+          "high": 96.1,
           "n": 165,
           "spread": true
         },
@@ -28,7 +28,7 @@
           "id": "knowledge",
           "category": "knowledge",
           "low": 28.4,
-          "high": 92.5,
+          "high": 92.1,
           "n": 141,
           "spread": true
         },
@@ -36,7 +36,7 @@
           "id": "math",
           "category": "math",
           "low": 31.7,
-          "high": 87.2,
+          "high": 88.8,
           "n": 119,
           "spread": true
         },
@@ -44,8 +44,8 @@
           "id": "reasoning",
           "category": "reasoning",
           "low": 35.4,
-          "high": 93.9,
-          "n": 154,
+          "high": 94.9,
+          "n": 153,
           "spread": true
         }
       ]
@@ -69,7 +69,7 @@
         {
           "id": "cais/hle",
           "category": "reasoning",
-          "rows": 106,
+          "rows": 107,
           "ok": true
         },
         {
@@ -137,7 +137,7 @@
           "category": "reasoning",
           "low": 5.6534,
           "high": 62.5,
-          "n": 74,
+          "n": 75,
           "spread": true
         }
       ]
@@ -147,7 +147,7 @@
       "url": "https://openrouter.ai/api/v1/models",
       "role": "price",
       "unit": "USD per million tokens",
-      "models": 145
+      "models": 146
     },
     "makers": {
       "ok": false,
@@ -371,6 +371,49 @@
       "first_seen": "2026-11-22"
     },
     {
+      "name": "GPT-6.3 Astra",
+      "names": [
+        "GPT-6.3 Astra"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 96.1,
+        "huggingface": null,
+        "composite": 96.1,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 94.9,
+        "huggingface": null,
+        "composite": 94.9,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 87.3,
+        "huggingface": null,
+        "composite": 87.3,
+        "split": null
+      },
+      "math": {
+        "benchlm": 88.8,
+        "huggingface": null,
+        "composite": 88.8,
+        "split": null
+      },
+      "price": {
+        "id": "openai/gpt-6.3-astra",
+        "input": 8,
+        "output": 40,
+        "free_route": false
+      },
+      "listed": "2026-12-11",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "Claude Fable 5.2",
       "names": [
         "Claude Fable 5.2"
@@ -381,9 +424,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 92.3,
+        "benchlm": 92.4,
         "huggingface": null,
-        "composite": 92.3,
+        "composite": 92.4,
         "split": null
       },
       "reasoning": {
@@ -393,9 +436,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 92.5,
+        "benchlm": 92.1,
         "huggingface": null,
-        "composite": 92.5,
+        "composite": 92.1,
         "split": null
       },
       "math": {
@@ -465,21 +508,21 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 93.9,
+        "benchlm": 93.8,
         "huggingface": null,
-        "composite": 93.9,
+        "composite": 93.8,
         "split": null
       },
       "knowledge": {
-        "benchlm": 88.4,
+        "benchlm": 88.5,
         "huggingface": null,
-        "composite": 88.4,
+        "composite": 88.5,
         "split": null
       },
       "math": {
-        "benchlm": 84.9,
+        "benchlm": 84.8,
         "huggingface": null,
-        "composite": 84.9,
+        "composite": 84.8,
         "split": null
       },
       "price": {
@@ -633,6 +676,49 @@
       }
     },
     {
+      "name": "GPT-6.2 Astra",
+      "names": [
+        "GPT-6.2 Astra"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 90.3,
+        "huggingface": null,
+        "composite": 90.3,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 92.7,
+        "huggingface": null,
+        "composite": 92.7,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 85.5,
+        "huggingface": null,
+        "composite": 85.5,
+        "split": null
+      },
+      "math": {
+        "benchlm": 83.3,
+        "huggingface": null,
+        "composite": 83.3,
+        "split": null
+      },
+      "price": {
+        "id": "openai/gpt-6.2-astra",
+        "input": 8,
+        "output": 40,
+        "free_route": false
+      },
+      "listed": "2026-11-17",
+      "first_seen": "2026-11-19"
+    },
+    {
       "name": "zai-org/GLM-4.7-FP8",
       "names": [
         "zai-org/GLM-4.7-FP8"
@@ -666,49 +752,6 @@
         "composite": null,
         "split": null
       }
-    },
-    {
-      "name": "GPT-6.2 Astra",
-      "names": [
-        "GPT-6.2 Astra"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 90.3,
-        "huggingface": null,
-        "composite": 90.3,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 92.6,
-        "huggingface": null,
-        "composite": 92.6,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 85.3,
-        "huggingface": null,
-        "composite": 85.3,
-        "split": null
-      },
-      "math": {
-        "benchlm": 83.1,
-        "huggingface": null,
-        "composite": 83.1,
-        "split": null
-      },
-      "price": {
-        "id": "openai/gpt-6.2-astra",
-        "input": 8,
-        "output": 40,
-        "free_route": false
-      },
-      "listed": "2026-11-17",
-      "first_seen": "2026-11-19"
     },
     {
       "name": "FINAL-Bench/Darwin-27B-Opus",
@@ -869,21 +912,21 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 89,
+        "benchlm": 88.9,
         "huggingface": null,
-        "composite": 89,
+        "composite": 88.9,
         "split": null
       },
       "knowledge": {
-        "benchlm": 83.5,
+        "benchlm": 83.6,
         "huggingface": null,
-        "composite": 83.5,
+        "composite": 83.6,
         "split": null
       },
       "math": {
-        "benchlm": 80.6,
+        "benchlm": 80.7,
         "huggingface": null,
-        "composite": 80.6,
+        "composite": 80.7,
         "split": null
       },
       "price": {
@@ -894,6 +937,49 @@
       },
       "listed": "2026-11-10",
       "first_seen": "2026-10-29"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "names": [
+        "DeepSeek V4.1 Flash 1214"
+      ],
+      "reliability": {
+        "benchlm": 0.25,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 85.9,
+        "huggingface": null,
+        "composite": 85.9,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "price": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "input": 0.034,
+        "output": 0.46,
+        "free_route": false
+      },
+      "listed": "2026-12-14",
+      "first_seen": "2026-12-17"
     },
     {
       "name": "FINAL-Bench/Darwin-31B-Opus",
@@ -1405,6 +1491,49 @@
       "first_seen": "2026-11-12"
     },
     {
+      "name": "GPT-6.2 Sol",
+      "names": [
+        "GPT-6.2 Sol"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 82.5,
+        "huggingface": null,
+        "composite": 82.5,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 89,
+        "huggingface": null,
+        "composite": 89,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 83,
+        "huggingface": null,
+        "composite": 83,
+        "split": null
+      },
+      "math": {
+        "benchlm": 79.5,
+        "huggingface": null,
+        "composite": 79.5,
+        "split": null
+      },
+      "price": {
+        "id": "openai/gpt-6.2-sol",
+        "input": 2,
+        "output": 10,
+        "free_route": false
+      },
+      "listed": "2026-11-17",
+      "first_seen": "2026-11-19"
+    },
+    {
       "name": "internlm/Intern-S1",
       "names": [
         "internlm/Intern-S1"
@@ -1473,49 +1602,6 @@
         "composite": 90.9,
         "split": null
       }
-    },
-    {
-      "name": "GPT-6.2 Sol",
-      "names": [
-        "GPT-6.2 Sol"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 82.5,
-        "huggingface": null,
-        "composite": 82.5,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 89.1,
-        "huggingface": null,
-        "composite": 89.1,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 82.9,
-        "huggingface": null,
-        "composite": 82.9,
-        "split": null
-      },
-      "math": {
-        "benchlm": 79.4,
-        "huggingface": null,
-        "composite": 79.4,
-        "split": null
-      },
-      "price": {
-        "id": "openai/gpt-6.2-sol",
-        "input": 2,
-        "output": 10,
-        "free_route": false
-      },
-      "listed": "2026-11-17",
-      "first_seen": "2026-11-19"
     },
     {
       "name": "zai-org/GLM-5.1-FP8",
@@ -1716,15 +1802,15 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 87.6,
+        "benchlm": 87.7,
         "huggingface": null,
-        "composite": 87.6,
+        "composite": 87.7,
         "split": null
       },
       "knowledge": {
-        "benchlm": 80.1,
+        "benchlm": 80.2,
         "huggingface": null,
-        "composite": 80.1,
+        "composite": 80.2,
         "split": null
       },
       "math": {
@@ -1977,21 +2063,21 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 80.8,
+        "benchlm": 80.9,
         "huggingface": null,
-        "composite": 80.8,
+        "composite": 80.9,
         "split": null
       },
       "reasoning": {
-        "benchlm": 82.5,
+        "benchlm": 82.7,
         "huggingface": null,
-        "composite": 82.5,
+        "composite": 82.7,
         "split": null
       },
       "knowledge": {
-        "benchlm": 78.7,
+        "benchlm": 78.8,
         "huggingface": null,
-        "composite": 78.7,
+        "composite": 78.8,
         "split": null
       },
       "math": {
@@ -2091,27 +2177,27 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 87.5,
+        "benchlm": 87.6,
         "huggingface": null,
-        "composite": 87.5,
+        "composite": 87.6,
         "split": null
       },
       "reasoning": {
-        "benchlm": 80.6,
+        "benchlm": 80.7,
         "huggingface": null,
-        "composite": 80.6,
+        "composite": 80.7,
         "split": null
       },
       "knowledge": {
-        "benchlm": 71.7,
+        "benchlm": 71.8,
         "huggingface": null,
-        "composite": 71.7,
+        "composite": 71.8,
         "split": null
       },
       "math": {
-        "benchlm": 77.3,
+        "benchlm": 77.4,
         "huggingface": null,
-        "composite": 77.3,
+        "composite": 77.4,
         "split": null
       },
       "price": {
@@ -2205,9 +2291,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 79,
+        "benchlm": 78.8,
         "huggingface": null,
-        "composite": 79,
+        "composite": 78.8,
         "split": null
       },
       "reasoning": {
@@ -2324,21 +2410,21 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 79.9,
+        "benchlm": 80,
         "huggingface": null,
-        "composite": 79.9,
+        "composite": 80,
         "split": null
       },
       "knowledge": {
-        "benchlm": 75.8,
+        "benchlm": 75.9,
         "huggingface": null,
-        "composite": 75.8,
+        "composite": 75.9,
         "split": null
       },
       "math": {
-        "benchlm": 76.3,
+        "benchlm": 76.4,
         "huggingface": null,
-        "composite": 76.3,
+        "composite": 76.4,
         "split": null
       },
       "price": {
@@ -2478,9 +2564,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 77.7,
+        "benchlm": 77.8,
         "huggingface": null,
-        "composite": 77.7,
+        "composite": 77.8,
         "split": null
       },
       "math": {
@@ -2509,9 +2595,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 81.3,
+        "benchlm": 81.4,
         "huggingface": null,
-        "composite": 81.3,
+        "composite": 81.4,
         "split": null
       },
       "reasoning": {
@@ -2580,15 +2666,15 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 81,
+        "benchlm": 81.1,
         "huggingface": null,
-        "composite": 81,
+        "composite": 81.1,
         "split": null
       },
       "reasoning": {
-        "benchlm": 74.9,
+        "benchlm": 75,
         "huggingface": null,
-        "composite": 74.9,
+        "composite": 75,
         "split": null
       },
       "knowledge": {
@@ -2657,21 +2743,21 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 77.8,
+        "benchlm": 77.9,
         "huggingface": null,
-        "composite": 77.8,
+        "composite": 77.9,
         "split": null
       },
       "reasoning": {
-        "benchlm": 77.3,
+        "benchlm": 77.4,
         "huggingface": null,
-        "composite": 77.3,
+        "composite": 77.4,
         "split": null
       },
       "knowledge": {
-        "benchlm": 77.5,
+        "benchlm": 77.6,
         "huggingface": null,
-        "composite": 77.5,
+        "composite": 77.6,
         "split": null
       },
       "math": {
@@ -2903,8 +2989,8 @@
       },
       "price": {
         "id": "moonshotai/kimi-k3",
-        "input": 1.5,
-        "output": 7.5,
+        "input": 0.192,
+        "output": 15.9,
         "free_route": false
       },
       "listed": "2026-07-16",
@@ -2946,8 +3032,8 @@
       },
       "price": {
         "id": "moonshotai/kimi-k3",
-        "input": 1.5,
-        "output": 7.5,
+        "input": 0.192,
+        "output": 15.9,
         "free_route": false
       },
       "listed": "2026-07-16"
@@ -2998,9 +3084,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 85.9,
+        "benchlm": 86,
         "huggingface": null,
-        "composite": 85.9,
+        "composite": 86,
         "split": null
       },
       "reasoning": {
@@ -3010,15 +3096,15 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 63,
+        "benchlm": 63.1,
         "huggingface": null,
-        "composite": 63,
+        "composite": 63.1,
         "split": null
       },
       "math": {
-        "benchlm": 74.2,
+        "benchlm": 74.1,
         "huggingface": null,
-        "composite": 74.2,
+        "composite": 74.1,
         "split": null
       },
       "price": {
@@ -3041,9 +3127,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 77.8,
+        "benchlm": 77.9,
         "huggingface": null,
-        "composite": 77.8,
+        "composite": 77.9,
         "split": null
       },
       "reasoning": {
@@ -3053,9 +3139,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 77,
+        "benchlm": 77.1,
         "huggingface": null,
-        "composite": 77,
+        "composite": 77.1,
         "split": null
       },
       "math": {
@@ -3191,9 +3277,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 75.1,
+        "benchlm": 75.2,
         "huggingface": null,
-        "composite": 75.1,
+        "composite": 75.2,
         "split": null
       },
       "reasoning": {
@@ -3203,15 +3289,15 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 72.2,
+        "benchlm": 72.3,
         "huggingface": null,
-        "composite": 72.2,
+        "composite": 72.3,
         "split": null
       },
       "math": {
-        "benchlm": 73.3,
+        "benchlm": 73.4,
         "huggingface": null,
-        "composite": 73.3,
+        "composite": 73.4,
         "split": null
       },
       "price": {
@@ -3221,6 +3307,48 @@
         "free_route": false
       },
       "listed": "2026-09-22"
+    },
+    {
+      "name": "Claude Opus 5",
+      "names": [
+        "Claude Opus 5"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 76.4,
+        "huggingface": null,
+        "composite": 76.4,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 74.7,
+        "huggingface": null,
+        "composite": 74.7,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 70.6,
+        "huggingface": null,
+        "composite": 70.6,
+        "split": null
+      },
+      "math": {
+        "benchlm": 72.1,
+        "huggingface": null,
+        "composite": 72.1,
+        "split": null
+      },
+      "price": {
+        "id": "anthropic/claude-opus-5",
+        "input": 5,
+        "output": 25,
+        "free_route": false
+      },
+      "listed": "2026-07-24"
     },
     {
       "name": "inclusionAI/LLaDA2.0-flash",
@@ -3259,48 +3387,6 @@
       "first_seen": "2026-11-12"
     },
     {
-      "name": "Claude Opus 5",
-      "names": [
-        "Claude Opus 5"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 76.4,
-        "huggingface": null,
-        "composite": 76.4,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 74.6,
-        "huggingface": null,
-        "composite": 74.6,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 70.5,
-        "huggingface": null,
-        "composite": 70.5,
-        "split": null
-      },
-      "math": {
-        "benchlm": 72,
-        "huggingface": null,
-        "composite": 72,
-        "split": null
-      },
-      "price": {
-        "id": "anthropic/claude-opus-5",
-        "input": 5,
-        "output": 25,
-        "free_route": false
-      },
-      "listed": "2026-07-24"
-    },
-    {
       "name": "GPT-5.6 Sol",
       "names": [
         "GPT-5.6 Sol"
@@ -3311,33 +3397,33 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 74.9,
+        "benchlm": 75,
         "huggingface": null,
-        "composite": 74.9,
+        "composite": 75,
         "split": null
       },
       "reasoning": {
-        "benchlm": 73,
+        "benchlm": 73.1,
         "huggingface": null,
-        "composite": 73,
+        "composite": 73.1,
         "split": null
       },
       "knowledge": {
+        "benchlm": 72.1,
+        "huggingface": null,
+        "composite": 72.1,
+        "split": null
+      },
+      "math": {
         "benchlm": 72,
         "huggingface": null,
         "composite": 72,
         "split": null
       },
-      "math": {
-        "benchlm": 71.9,
-        "huggingface": null,
-        "composite": 71.9,
-        "split": null
-      },
       "price": {
         "id": "openai/gpt-5.6-sol",
-        "input": 5.5,
-        "output": 33,
+        "input": 5,
+        "output": 30,
         "free_route": false
       },
       "listed": "2026-07-09"
@@ -3424,10 +3510,10 @@
       },
       "sources_present": 2,
       "coding": {
-        "benchlm": 31.6,
+        "benchlm": 31.3,
         "huggingface": 73.9,
-        "composite": 52.75,
-        "split": 42.3
+        "composite": 52.6,
+        "split": 42.6
       },
       "reasoning": {
         "benchlm": null,
@@ -3449,8 +3535,8 @@
       },
       "price": {
         "id": "reflection/beam-1.0-501b-a23b",
-        "input": 0.3,
-        "output": 1,
+        "input": 0.125,
+        "output": 0.4,
         "free_route": false
       },
       "listed": "2026-10-16",
@@ -3467,15 +3553,15 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 76.2,
+        "benchlm": 76.3,
         "huggingface": null,
-        "composite": 76.2,
+        "composite": 76.3,
         "split": null
       },
       "reasoning": {
-        "benchlm": 68.5,
+        "benchlm": 68.6,
         "huggingface": null,
-        "composite": 68.5,
+        "composite": 68.6,
         "split": null
       },
       "knowledge": {
@@ -3586,15 +3672,15 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 75.1,
+        "benchlm": 75.2,
         "huggingface": null,
-        "composite": 75.1,
+        "composite": 75.2,
         "split": null
       },
       "knowledge": {
-        "benchlm": 68.7,
+        "benchlm": 68.8,
         "huggingface": null,
-        "composite": 68.7,
+        "composite": 68.8,
         "split": null
       },
       "math": {
@@ -3748,15 +3834,15 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 66.1,
+        "benchlm": 66.2,
         "huggingface": 77.4,
-        "composite": 71.75,
-        "split": 11.3
+        "composite": 71.8,
+        "split": 11.2
       },
       "knowledge": {
-        "benchlm": 66.6,
+        "benchlm": 66.7,
         "huggingface": null,
-        "composite": 66.6,
+        "composite": 66.7,
         "split": null
       },
       "math": {
@@ -3767,7 +3853,7 @@
       },
       "price": {
         "id": "moonshotai/kimi-k3.1-pro",
-        "input": 0.253,
+        "input": 0.207,
         "output": 8.1,
         "free_route": false
       },
@@ -3818,49 +3904,6 @@
       "first_seen": "2026-11-20"
     },
     {
-      "name": "Muse Wonder",
-      "names": [
-        "Muse Wonder"
-      ],
-      "reliability": {
-        "benchlm": 0.75,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 73.9,
-        "huggingface": null,
-        "composite": 73.9,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 70.9,
-        "huggingface": null,
-        "composite": 70.9,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 67.2,
-        "huggingface": null,
-        "composite": 67.2,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "price": {
-        "id": "meta/muse-wonder",
-        "input": 4,
-        "output": 20,
-        "free_route": false
-      },
-      "listed": "2026-10-12",
-      "first_seen": "2026-10-26"
-    },
-    {
       "name": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
       "names": [
         "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16"
@@ -3896,48 +3939,47 @@
       }
     },
     {
-      "name": "Inkling 2 Small",
+      "name": "Muse Wonder",
       "names": [
-        "Inkling 2 Small",
-        "thinkingmachines/Inkling-2-Small"
+        "Muse Wonder"
       ],
       "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.5
+        "benchlm": 0.75,
+        "huggingface": 0.0
       },
-      "sources_present": 2,
+      "sources_present": 1,
       "coding": {
-        "benchlm": 71.1,
-        "huggingface": 97.7,
-        "composite": 84.4,
-        "split": 26.6
+        "benchlm": 73.9,
+        "huggingface": null,
+        "composite": 73.9,
+        "split": null
       },
       "reasoning": {
-        "benchlm": 66.4,
-        "huggingface": 68.6,
-        "composite": 67.5,
-        "split": 2.2
+        "benchlm": 70.3,
+        "huggingface": null,
+        "composite": 70.3,
+        "split": null
       },
       "knowledge": {
-        "benchlm": 63.5,
+        "benchlm": 67.4,
         "huggingface": null,
-        "composite": 63.5,
+        "composite": 67.4,
         "split": null
       },
       "math": {
-        "benchlm": 65.1,
+        "benchlm": null,
         "huggingface": null,
-        "composite": 65.1,
+        "composite": null,
         "split": null
       },
       "price": {
-        "id": "thinkingmachines/inkling-2-small",
-        "input": 0.3,
-        "output": 1,
+        "id": "meta/muse-wonder",
+        "input": 4,
+        "output": 20,
         "free_route": false
       },
-      "listed": "2026-11-09",
-      "first_seen": "2026-11-12"
+      "listed": "2026-10-12",
+      "first_seen": "2026-10-26"
     },
     {
       "name": "nvidia/Nemotron-Cascade-14B-Thinking",
@@ -4046,6 +4088,48 @@
       }
     },
     {
+      "name": "GPT-5.4 Pro",
+      "names": [
+        "GPT-5.4 Pro"
+      ],
+      "reliability": {
+        "benchlm": 0.75,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 72.9,
+        "huggingface": null,
+        "composite": 72.9,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 65.6,
+        "huggingface": null,
+        "composite": 65.6,
+        "split": null
+      },
+      "math": {
+        "benchlm": 68.4,
+        "huggingface": null,
+        "composite": 68.4,
+        "split": null
+      },
+      "price": {
+        "id": "openai/gpt-5.4-pro",
+        "input": 30,
+        "output": 180,
+        "free_route": false
+      },
+      "listed": "2026-03-05"
+    },
+    {
       "name": "Qwen/Qwen3-Coder-Next",
       "names": [
         "Qwen/Qwen3-Coder-Next"
@@ -4123,54 +4207,12 @@
       },
       "price": {
         "id": "deepseek/deepseek-v4.1-flash-1017",
-        "input": 0.15,
-        "output": 0.6,
+        "input": 0.045,
+        "output": 0.25,
         "free_route": false
       },
       "listed": "2026-10-17",
       "first_seen": "2026-10-26"
-    },
-    {
-      "name": "GPT-5.4 Pro",
-      "names": [
-        "GPT-5.4 Pro"
-      ],
-      "reliability": {
-        "benchlm": 0.75,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 72.8,
-        "huggingface": null,
-        "composite": 72.8,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 65.5,
-        "huggingface": null,
-        "composite": 65.5,
-        "split": null
-      },
-      "math": {
-        "benchlm": 68.4,
-        "huggingface": null,
-        "composite": 68.4,
-        "split": null
-      },
-      "price": {
-        "id": "openai/gpt-5.4-pro",
-        "input": 30,
-        "output": 180,
-        "free_route": false
-      },
-      "listed": "2026-03-05"
     },
     {
       "name": "GPT-5.5",
@@ -4215,47 +4257,91 @@
       "listed": "2026-04-24"
     },
     {
-      "name": "Qwen4 Max",
+      "name": "MiniMax M4",
       "names": [
-        "Qwen4 Max"
+        "MiniMax M4"
       ],
       "reliability": {
-        "benchlm": 1.0,
+        "benchlm": 0.5,
         "huggingface": 0.0
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 74.8,
+        "benchlm": 72.8,
         "huggingface": null,
-        "composite": 74.8,
+        "composite": 72.8,
         "split": null
       },
       "reasoning": {
-        "benchlm": 64.3,
+        "benchlm": 64.5,
         "huggingface": null,
-        "composite": 64.3,
+        "composite": 64.5,
         "split": null
       },
       "knowledge": {
-        "benchlm": 65.7,
+        "benchlm": null,
         "huggingface": null,
-        "composite": 65.7,
+        "composite": null,
         "split": null
       },
       "math": {
-        "benchlm": 67.1,
+        "benchlm": null,
         "huggingface": null,
-        "composite": 67.1,
+        "composite": null,
         "split": null
       },
       "price": {
-        "id": "qwen/qwen4-max",
-        "input": 1.425,
-        "output": 4.275,
+        "id": "minimax/minimax-m4",
+        "input": 0.8,
+        "output": 3.1,
         "free_route": false
       },
-      "listed": "2026-11-16",
-      "first_seen": "2026-11-19"
+      "listed": "2026-12-03",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "name": "Inkling 2 Small",
+      "names": [
+        "Inkling 2 Small",
+        "thinkingmachines/Inkling-2-Small"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.5
+      },
+      "sources_present": 2,
+      "coding": {
+        "benchlm": 70.5,
+        "huggingface": 97.7,
+        "composite": 84.1,
+        "split": 27.2
+      },
+      "reasoning": {
+        "benchlm": 64.3,
+        "huggingface": 68.6,
+        "composite": 66.45,
+        "split": 4.3
+      },
+      "knowledge": {
+        "benchlm": 60.2,
+        "huggingface": null,
+        "composite": 60.2,
+        "split": null
+      },
+      "math": {
+        "benchlm": 63.5,
+        "huggingface": null,
+        "composite": 63.5,
+        "split": null
+      },
+      "price": {
+        "id": "thinkingmachines/inkling-2-small",
+        "input": 0.15,
+        "output": 0.5,
+        "free_route": false
+      },
+      "listed": "2026-11-09",
+      "first_seen": "2026-11-12"
     },
     {
       "name": "mistralai/Mistral-Large-Instruct-2411",
@@ -4335,6 +4421,49 @@
       "listed": "2026-08-12"
     },
     {
+      "name": "Qwen4 Max",
+      "names": [
+        "Qwen4 Max"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 74.7,
+        "huggingface": null,
+        "composite": 74.7,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 64.3,
+        "huggingface": null,
+        "composite": 64.3,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 65.6,
+        "huggingface": null,
+        "composite": 65.6,
+        "split": null
+      },
+      "math": {
+        "benchlm": 67,
+        "huggingface": null,
+        "composite": 67,
+        "split": null
+      },
+      "price": {
+        "id": "qwen/qwen4-max",
+        "input": 1.425,
+        "output": 4.275,
+        "free_route": false
+      },
+      "listed": "2026-11-16",
+      "first_seen": "2026-11-19"
+    },
+    {
       "name": "openbmb/MiniCPM5-2B",
       "names": [
         "openbmb/MiniCPM5-2B"
@@ -4393,9 +4522,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 71.6,
+        "benchlm": 71.7,
         "huggingface": null,
-        "composite": 71.6,
+        "composite": 71.7,
         "split": null
       },
       "math": {
@@ -4485,6 +4614,49 @@
       "listed": "2025-07-08"
     },
     {
+      "name": "Muse Ember 1.1",
+      "names": [
+        "Muse Ember 1.1"
+      ],
+      "reliability": {
+        "benchlm": 0.75,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 68.7,
+        "huggingface": null,
+        "composite": 68.7,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 64.1,
+        "huggingface": null,
+        "composite": 64.1,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "math": {
+        "benchlm": 67.1,
+        "huggingface": null,
+        "composite": 67.1,
+        "split": null
+      },
+      "price": {
+        "id": "meta/muse-ember-1.1",
+        "input": 0.07,
+        "output": 0.35,
+        "free_route": false
+      },
+      "listed": "2026-12-08",
+      "first_seen": "2026-12-12"
+    },
+    {
       "name": "MiMo-V2.6-Flash",
       "names": [
         "MiMo-V2.6-Flash"
@@ -4495,9 +4667,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 66.7,
+        "benchlm": 66.6,
         "huggingface": null,
-        "composite": 66.7,
+        "composite": 66.6,
         "split": null
       },
       "reasoning": {
@@ -4556,9 +4728,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 64,
+        "benchlm": 64.1,
         "huggingface": null,
-        "composite": 64,
+        "composite": 64.1,
         "split": null
       },
       "price": {
@@ -4712,49 +4884,6 @@
       }
     },
     {
-      "name": "Muse Ember 1.1",
-      "names": [
-        "Muse Ember 1.1"
-      ],
-      "reliability": {
-        "benchlm": 0.5,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 64.1,
-        "huggingface": null,
-        "composite": 64.1,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "math": {
-        "benchlm": 67.1,
-        "huggingface": null,
-        "composite": 67.1,
-        "split": null
-      },
-      "price": {
-        "id": "meta/muse-ember-1.1:free",
-        "input": 0,
-        "output": 0,
-        "free_route": true
-      },
-      "listed": "2026-12-08",
-      "first_seen": "2026-12-12"
-    },
-    {
       "name": "GPT-5.6 Terra",
       "names": [
         "GPT-5.6 Terra"
@@ -4843,15 +4972,15 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 69,
+        "benchlm": 69.1,
         "huggingface": null,
-        "composite": 69,
+        "composite": 69.1,
         "split": null
       },
       "reasoning": {
-        "benchlm": 66.2,
+        "benchlm": 66.3,
         "huggingface": null,
-        "composite": 66.2,
+        "composite": 66.3,
         "split": null
       },
       "knowledge": {
@@ -4861,9 +4990,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 65.2,
+        "benchlm": 65.3,
         "huggingface": null,
-        "composite": 65.2,
+        "composite": 65.3,
         "split": null
       },
       "price": {
@@ -4980,6 +5109,49 @@
       }
     },
     {
+      "name": "DeepSeek V4 Pro",
+      "names": [
+        "DeepSeek V4 Pro",
+        "deepseek-ai/DeepSeek-V4-Pro"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.75
+      },
+      "sources_present": 2,
+      "coding": {
+        "benchlm": 57.8,
+        "huggingface": 68,
+        "composite": 62.9,
+        "split": 10.2
+      },
+      "reasoning": {
+        "benchlm": 64.6,
+        "huggingface": 63.9,
+        "composite": 64.25,
+        "split": 0.7
+      },
+      "knowledge": {
+        "benchlm": 59.9,
+        "huggingface": 87.5,
+        "composite": 73.7,
+        "split": 27.6
+      },
+      "math": {
+        "benchlm": 59.3,
+        "huggingface": null,
+        "composite": 59.3,
+        "split": null
+      },
+      "price": {
+        "id": "deepseek/deepseek-v4-pro",
+        "input": 0.8882,
+        "output": 1.5082,
+        "free_route": false
+      },
+      "listed": "2026-04-24"
+    },
+    {
       "name": "MiniMaxAI/MiniMax-M2.1",
       "names": [
         "MiniMaxAI/MiniMax-M2.1"
@@ -5057,49 +5229,6 @@
         "free_route": false
       },
       "listed": "2026-02-25"
-    },
-    {
-      "name": "DeepSeek V4 Pro",
-      "names": [
-        "DeepSeek V4 Pro",
-        "deepseek-ai/DeepSeek-V4-Pro"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.75
-      },
-      "sources_present": 2,
-      "coding": {
-        "benchlm": 57.5,
-        "huggingface": 68,
-        "composite": 62.75,
-        "split": 10.5
-      },
-      "reasoning": {
-        "benchlm": 64.5,
-        "huggingface": 63.9,
-        "composite": 64.2,
-        "split": 0.6
-      },
-      "knowledge": {
-        "benchlm": 59.7,
-        "huggingface": 87.5,
-        "composite": 73.6,
-        "split": 27.8
-      },
-      "math": {
-        "benchlm": 59.1,
-        "huggingface": null,
-        "composite": 59.1,
-        "split": null
-      },
-      "price": {
-        "id": "deepseek/deepseek-v4-pro",
-        "input": 0.89,
-        "output": 1.5069,
-        "free_route": false
-      },
-      "listed": "2026-04-24"
     },
     {
       "name": "Qwen/Qwen2.5-VL-72B-Instruct",
@@ -5180,50 +5309,6 @@
       "first_seen": "2026-11-12"
     },
     {
-      "name": "MiniMax M3.1 Flash",
-      "names": [
-        "MiniMax M3.1 Flash",
-        "MiniMaxAI/MiniMax-M3.1-Flash"
-      ],
-      "reliability": {
-        "benchlm": 0.75,
-        "huggingface": 0.25
-      },
-      "sources_present": 2,
-      "coding": {
-        "benchlm": 77.8,
-        "huggingface": null,
-        "composite": 77.8,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 61.6,
-        "huggingface": 43.4,
-        "composite": 52.5,
-        "split": 18.2
-      },
-      "knowledge": {
-        "benchlm": 62.2,
-        "huggingface": null,
-        "composite": 62.2,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "price": {
-        "id": "minimax/minimax-m3.1-flash",
-        "input": 0.15,
-        "output": 0.6,
-        "free_route": false
-      },
-      "listed": "2026-10-19",
-      "first_seen": "2026-10-26"
-    },
-    {
       "name": "RedHatAI/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
       "names": [
         "RedHatAI/NVIDIA-Nemotron-3-Super-120B-A12B-BF16"
@@ -5293,6 +5378,93 @@
         "split": null
       },
       "first_seen": "2026-11-12"
+    },
+    {
+      "name": "MiniMax M3.1 Flash",
+      "names": [
+        "MiniMax M3.1 Flash",
+        "MiniMaxAI/MiniMax-M3.1-Flash"
+      ],
+      "reliability": {
+        "benchlm": 0.75,
+        "huggingface": 0.25
+      },
+      "sources_present": 2,
+      "coding": {
+        "benchlm": 77.8,
+        "huggingface": null,
+        "composite": 77.8,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 61.4,
+        "huggingface": 43.4,
+        "composite": 52.4,
+        "split": 18
+      },
+      "knowledge": {
+        "benchlm": 62.1,
+        "huggingface": null,
+        "composite": 62.1,
+        "split": null
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "price": {
+        "id": "minimax/minimax-m3.1-flash",
+        "input": 0.15,
+        "output": 0.6,
+        "free_route": false
+      },
+      "listed": "2026-10-19",
+      "first_seen": "2026-10-26"
+    },
+    {
+      "name": "GLM-5.4",
+      "names": [
+        "GLM-5.4"
+      ],
+      "reliability": {
+        "benchlm": 0.75,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 67.3,
+        "huggingface": null,
+        "composite": 67.3,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 62.5,
+        "huggingface": null,
+        "composite": 62.5,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "math": {
+        "benchlm": 62.2,
+        "huggingface": null,
+        "composite": 62.2,
+        "split": null
+      },
+      "price": {
+        "id": "z-ai/glm-5.4",
+        "input": 1.4,
+        "output": 4.4,
+        "free_route": false
+      },
+      "listed": "2026-12-02",
+      "first_seen": "2026-12-06"
     },
     {
       "name": "Grok 4.6",
@@ -5391,16 +5563,16 @@
       },
       "sources_present": 2,
       "coding": {
-        "benchlm": 60.3,
+        "benchlm": 60.4,
         "huggingface": 62.1,
-        "composite": 61.2,
-        "split": 1.8
+        "composite": 61.25,
+        "split": 1.7
       },
       "reasoning": {
-        "benchlm": 52.3,
+        "benchlm": 52.4,
         "huggingface": 69.4,
-        "composite": 60.85,
-        "split": 17.1
+        "composite": 60.9,
+        "split": 17
       },
       "knowledge": {
         "benchlm": 55.6,
@@ -5416,54 +5588,11 @@
       },
       "price": {
         "id": "z-ai/glm-5.2",
-        "input": 0.007,
-        "output": 5.8,
+        "input": 0.62,
+        "output": 2.42,
         "free_route": false
       },
       "listed": "2026-06-16"
-    },
-    {
-      "name": "GLM-5.4",
-      "names": [
-        "GLM-5.4"
-      ],
-      "reliability": {
-        "benchlm": 0.75,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 66.5,
-        "huggingface": null,
-        "composite": 66.5,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 63.6,
-        "huggingface": null,
-        "composite": 63.6,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "math": {
-        "benchlm": 61.2,
-        "huggingface": null,
-        "composite": 61.2,
-        "split": null
-      },
-      "price": {
-        "id": "z-ai/glm-5.4",
-        "input": 1.4,
-        "output": 4.4,
-        "free_route": false
-      },
-      "listed": "2026-12-02",
-      "first_seen": "2026-12-06"
     },
     {
       "name": "nitrai-research/Moderato-V1-Pro",
@@ -5547,15 +5676,15 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 67.3,
+        "benchlm": 67.4,
         "huggingface": null,
-        "composite": 67.3,
+        "composite": 67.4,
         "split": null
       },
       "reasoning": {
-        "benchlm": 64,
+        "benchlm": 64.1,
         "huggingface": null,
-        "composite": 64,
+        "composite": 64.1,
         "split": null
       },
       "knowledge": {
@@ -5565,11 +5694,53 @@
         "split": null
       },
       "math": {
-        "benchlm": 62.5,
+        "benchlm": 62.6,
         "huggingface": null,
-        "composite": 62.5,
+        "composite": 62.6,
         "split": null
       }
+    },
+    {
+      "name": "Kimi K3",
+      "names": [
+        "Kimi K3"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 64.8,
+        "huggingface": null,
+        "composite": 64.8,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 61.9,
+        "huggingface": null,
+        "composite": 61.9,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 66.5,
+        "huggingface": null,
+        "composite": 66.5,
+        "split": null
+      },
+      "math": {
+        "benchlm": 59.1,
+        "huggingface": null,
+        "composite": 59.1,
+        "split": null
+      },
+      "price": {
+        "id": "moonshotai/kimi-k3",
+        "input": 0.192,
+        "output": 15.9,
+        "free_route": false
+      },
+      "listed": "2026-07-16"
     },
     {
       "name": "ornith-ai/Ornith-1.0-35B",
@@ -5605,48 +5776,6 @@
         "composite": null,
         "split": null
       }
-    },
-    {
-      "name": "Kimi K3",
-      "names": [
-        "Kimi K3"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 64.8,
-        "huggingface": null,
-        "composite": 64.8,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 61.8,
-        "huggingface": null,
-        "composite": 61.8,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 66.3,
-        "huggingface": null,
-        "composite": 66.3,
-        "split": null
-      },
-      "math": {
-        "benchlm": 59.1,
-        "huggingface": null,
-        "composite": 59.1,
-        "split": null
-      },
-      "price": {
-        "id": "moonshotai/kimi-k3",
-        "input": 1.5,
-        "output": 7.5,
-        "free_route": false
-      },
-      "listed": "2026-07-16"
     },
     {
       "name": "google/diffusiongemma-26B-A4B-it",
@@ -5685,6 +5814,85 @@
       "first_seen": "2026-11-12"
     },
     {
+      "name": "Step 5 Preview",
+      "names": [
+        "Step 5 Preview"
+      ],
+      "reliability": {
+        "benchlm": 0.75,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 68.4,
+        "huggingface": null,
+        "composite": 68.4,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 59.1,
+        "huggingface": null,
+        "composite": 59.1,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 60.2,
+        "huggingface": null,
+        "composite": 60.2,
+        "split": null
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "price": {
+        "id": "stepfun/step-5",
+        "input": 1,
+        "output": 2.7,
+        "free_route": false
+      },
+      "listed": "2026-11-30",
+      "first_seen": "2026-09-29"
+    },
+    {
+      "name": "intel-ai/GLM-5.3-MXFP4-AutoRound",
+      "names": [
+        "intel-ai/GLM-5.3-MXFP4-AutoRound"
+      ],
+      "reliability": {
+        "benchlm": 0.0,
+        "huggingface": 0.25
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": null,
+        "huggingface": 62.5,
+        "composite": 62.5,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "MiMo-V2-Flash",
       "names": [
         "MiMo-V2-Flash",
@@ -5721,49 +5929,6 @@
       }
     },
     {
-      "name": "Step 5 Preview",
-      "names": [
-        "Step 5 Preview"
-      ],
-      "reliability": {
-        "benchlm": 0.75,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 68.3,
-        "huggingface": null,
-        "composite": 68.3,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 58.8,
-        "huggingface": null,
-        "composite": 58.8,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 60,
-        "huggingface": null,
-        "composite": 60,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "price": {
-        "id": "stepfun/step-5",
-        "input": 1,
-        "output": 2.7,
-        "free_route": false
-      },
-      "listed": "2026-11-30",
-      "first_seen": "2026-09-29"
-    },
-    {
       "name": "GPT-5.4",
       "names": [
         "GPT-5.4"
@@ -5780,9 +5945,9 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 65.3,
+        "benchlm": 65.4,
         "huggingface": null,
-        "composite": 65.3,
+        "composite": 65.4,
         "split": null
       },
       "knowledge": {
@@ -5817,10 +5982,10 @@
       },
       "sources_present": 2,
       "coding": {
-        "benchlm": 52.9,
+        "benchlm": 53,
         "huggingface": 69.4,
-        "composite": 61.15,
-        "split": 16.5
+        "composite": 61.2,
+        "split": 16.4
       },
       "reasoning": {
         "benchlm": 51.4,
@@ -5934,6 +6099,48 @@
       "listed": "2025-04-28"
     },
     {
+      "name": "Claude Opus 4.7",
+      "names": [
+        "Claude Opus 4.7"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 64.9,
+        "huggingface": null,
+        "composite": 64.9,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 61.1,
+        "huggingface": null,
+        "composite": 61.1,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 59.4,
+        "huggingface": null,
+        "composite": 59.4,
+        "split": null
+      },
+      "math": {
+        "benchlm": 61.3,
+        "huggingface": null,
+        "composite": 61.3,
+        "split": null
+      },
+      "price": {
+        "id": "anthropic/claude-opus-4.7",
+        "input": 5,
+        "output": 25,
+        "free_route": false
+      },
+      "listed": "2026-04-16"
+    },
+    {
       "name": "Gemini 3.1 Pro",
       "names": [
         "Gemini 3.1 Pro"
@@ -5974,48 +6181,6 @@
         "free_route": false
       },
       "listed": "2026-02-19"
-    },
-    {
-      "name": "Claude Opus 4.7",
-      "names": [
-        "Claude Opus 4.7"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 64.8,
-        "huggingface": null,
-        "composite": 64.8,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 61.1,
-        "huggingface": null,
-        "composite": 61.1,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 59.4,
-        "huggingface": null,
-        "composite": 59.4,
-        "split": null
-      },
-      "math": {
-        "benchlm": 61.2,
-        "huggingface": null,
-        "composite": 61.2,
-        "split": null
-      },
-      "price": {
-        "id": "anthropic/claude-opus-4.7",
-        "input": 5,
-        "output": 25,
-        "free_route": false
-      },
-      "listed": "2026-04-16"
     },
     {
       "name": "meta-llama/Llama-3.1-405B",
@@ -6242,9 +6407,9 @@
       },
       "sources_present": 2,
       "coding": {
-        "benchlm": 63,
+        "benchlm": 63.1,
         "huggingface": null,
-        "composite": 63,
+        "composite": 63.1,
         "split": null
       },
       "reasoning": {
@@ -6269,7 +6434,7 @@
         "id": "z-ai/glm-5.3",
         "input": 0.0697,
         "output": 1.4,
-        "free_route": false
+        "free_route": true
       },
       "listed": "2026-08-18"
     },
@@ -6290,15 +6455,15 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 56.7,
+        "benchlm": 56.8,
         "huggingface": null,
-        "composite": 56.7,
+        "composite": 56.8,
         "split": null
       },
       "knowledge": {
-        "benchlm": 62.9,
+        "benchlm": 63,
         "huggingface": null,
-        "composite": 62.9,
+        "composite": 63,
         "split": null
       },
       "math": {
@@ -6332,15 +6497,15 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 60.9,
+        "benchlm": 61,
         "huggingface": null,
-        "composite": 60.9,
+        "composite": 61,
         "split": null
       },
       "knowledge": {
-        "benchlm": 66.1,
+        "benchlm": 66.2,
         "huggingface": null,
-        "composite": 66.1,
+        "composite": 66.2,
         "split": null
       },
       "math": {
@@ -6423,10 +6588,10 @@
         "split": null
       },
       "math": {
-        "benchlm": 45.9,
+        "benchlm": 45.8,
         "huggingface": 73.9,
-        "composite": 59.9,
-        "split": 28
+        "composite": 59.85,
+        "split": 28.1
       }
     },
     {
@@ -6475,9 +6640,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 66.8,
+        "benchlm": 66.9,
         "huggingface": null,
-        "composite": 66.8,
+        "composite": 66.9,
         "split": null
       },
       "reasoning": {
@@ -6506,49 +6671,6 @@
       },
       "listed": "2026-10-07",
       "first_seen": "2026-10-08"
-    },
-    {
-      "name": "MiMo-V2.6-Pro",
-      "names": [
-        "MiMo-V2.6-Pro"
-      ],
-      "reliability": {
-        "benchlm": 0.5,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 66.9,
-        "huggingface": null,
-        "composite": 66.9,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 53.9,
-        "huggingface": null,
-        "composite": 53.9,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "price": {
-        "id": "xiaomi/mimo-v2.6-pro",
-        "input": 0.435,
-        "output": 0.87,
-        "free_route": false
-      },
-      "listed": "2026-09-21",
-      "first_seen": "2026-09-29"
     },
     {
       "name": "ByteDance-Seed/Seed-OSS-36B-Base-woSyn",
@@ -6596,21 +6718,21 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 60.4,
+        "benchlm": 60.5,
         "huggingface": null,
-        "composite": 60.4,
+        "composite": 60.5,
         "split": null
       },
       "reasoning": {
-        "benchlm": 53,
+        "benchlm": 53.1,
         "huggingface": null,
-        "composite": 53,
+        "composite": 53.1,
         "split": null
       },
       "knowledge": {
-        "benchlm": 70.5,
+        "benchlm": 70.6,
         "huggingface": null,
-        "composite": 70.5,
+        "composite": 70.6,
         "split": null
       },
       "math": {
@@ -6619,6 +6741,49 @@
         "composite": 57.2,
         "split": null
       }
+    },
+    {
+      "name": "MiMo-V2.6-Pro",
+      "names": [
+        "MiMo-V2.6-Pro"
+      ],
+      "reliability": {
+        "benchlm": 0.5,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 66.9,
+        "huggingface": null,
+        "composite": 66.9,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 53.7,
+        "huggingface": null,
+        "composite": 53.7,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "price": {
+        "id": "xiaomi/mimo-v2.6-pro",
+        "input": 0.435,
+        "output": 0.87,
+        "free_route": false
+      },
+      "listed": "2026-09-21",
+      "first_seen": "2026-09-29"
     },
     {
       "name": "Kimi K2.5",
@@ -6638,10 +6803,10 @@
         "split": 18.5
       },
       "reasoning": {
-        "benchlm": 44.5,
+        "benchlm": 44.6,
         "huggingface": 62.4,
-        "composite": 53.45,
-        "split": 17.9
+        "composite": 53.5,
+        "split": 17.8
       },
       "knowledge": {
         "benchlm": 45.9,
@@ -6709,9 +6874,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 60.6,
+        "benchlm": 60.7,
         "huggingface": null,
-        "composite": 60.6,
+        "composite": 60.7,
         "split": null
       },
       "reasoning": {
@@ -6721,9 +6886,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 61.3,
+        "benchlm": 61.4,
         "huggingface": null,
-        "composite": 61.3,
+        "composite": 61.4,
         "split": null
       },
       "math": {
@@ -6751,9 +6916,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 55.3,
+        "benchlm": 55.4,
         "huggingface": null,
-        "composite": 55.3,
+        "composite": 55.4,
         "split": null
       },
       "reasoning": {
@@ -6904,6 +7069,48 @@
       "listed": "2025-07-25"
     },
     {
+      "name": "GPT-5.2",
+      "names": [
+        "GPT-5.2"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 57.6,
+        "huggingface": null,
+        "composite": 57.6,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 60,
+        "huggingface": null,
+        "composite": 60,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 60.6,
+        "huggingface": null,
+        "composite": 60.6,
+        "split": null
+      },
+      "math": {
+        "benchlm": 59.3,
+        "huggingface": null,
+        "composite": 59.3,
+        "split": null
+      },
+      "price": {
+        "id": "openai/gpt-5.2",
+        "input": 1.75,
+        "output": 14,
+        "free_route": false
+      },
+      "listed": "2025-12-10"
+    },
+    {
       "name": "Claude Sonnet 5",
       "names": [
         "Claude Sonnet 5"
@@ -6914,9 +7121,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 61.8,
+        "benchlm": 61.9,
         "huggingface": null,
-        "composite": 61.8,
+        "composite": 61.9,
         "split": null
       },
       "reasoning": {
@@ -6944,48 +7151,6 @@
         "free_route": false
       },
       "listed": "2026-06-30"
-    },
-    {
-      "name": "GPT-5.2",
-      "names": [
-        "GPT-5.2"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 57.5,
-        "huggingface": null,
-        "composite": 57.5,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 59.9,
-        "huggingface": null,
-        "composite": 59.9,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 60.6,
-        "huggingface": null,
-        "composite": 60.6,
-        "split": null
-      },
-      "math": {
-        "benchlm": 59.2,
-        "huggingface": null,
-        "composite": 59.2,
-        "split": null
-      },
-      "price": {
-        "id": "openai/gpt-5.2",
-        "input": 1.75,
-        "output": 14,
-        "free_route": false
-      },
-      "listed": "2025-12-10"
     },
     {
       "name": "poolside/Laguna-XS-2.1",
@@ -7304,10 +7469,10 @@
         "split": 24
       },
       "reasoning": {
-        "benchlm": 49,
+        "benchlm": 49.1,
         "huggingface": 66.6,
-        "composite": 57.8,
-        "split": 17.6
+        "composite": 57.85,
+        "split": 17.5
       },
       "knowledge": {
         "benchlm": 50.7,
@@ -7366,8 +7531,8 @@
       },
       "price": {
         "id": "meta/muse-glimmer-30b",
-        "input": 0.3,
-        "output": 1.2,
+        "input": 0.13,
+        "output": 0.9,
         "free_route": false
       },
       "listed": "2026-08-09"
@@ -7426,33 +7591,33 @@
       },
       "sources_present": 2,
       "coding": {
-        "benchlm": 61.7,
+        "benchlm": 61.8,
         "huggingface": null,
-        "composite": 61.7,
+        "composite": 61.8,
         "split": null
       },
       "reasoning": {
-        "benchlm": 54,
+        "benchlm": 52.5,
         "huggingface": 86.9,
-        "composite": 70.45,
-        "split": 32.9
+        "composite": 69.7,
+        "split": 34.4
       },
       "knowledge": {
-        "benchlm": 49,
+        "benchlm": 49.6,
         "huggingface": null,
-        "composite": 49,
+        "composite": 49.6,
         "split": null
       },
       "math": {
-        "benchlm": 52.5,
+        "benchlm": 52.9,
         "huggingface": null,
-        "composite": 52.5,
+        "composite": 52.9,
         "split": null
       },
       "price": {
         "id": "qwen/qwen4-35b-a3b",
-        "input": 0.024,
-        "output": 0.144,
+        "input": 0.02,
+        "output": 0.15,
         "free_route": false
       },
       "listed": "2026-12-04",
@@ -7495,48 +7660,11 @@
       },
       "price": {
         "id": "qwen/qwen3.6-27b",
-        "input": 0.249,
-        "output": 2.43,
+        "input": 0.32,
+        "output": 3.2,
         "free_route": false
       },
       "listed": "2026-04-27"
-    },
-    {
-      "name": "MiMo-V2.5-Pro",
-      "names": [
-        "MiMo-V2.5-Pro",
-        "XiaomiMiMo/MiMo-V2.5-Pro"
-      ],
-      "reliability": {
-        "benchlm": 0.75,
-        "huggingface": 0.75
-      },
-      "sources_present": 2,
-      "coding": {
-        "benchlm": 51.9,
-        "huggingface": 68.1,
-        "composite": 60,
-        "split": 16.2
-      },
-      "reasoning": {
-        "benchlm": 50.8,
-        "huggingface": 57.4,
-        "composite": 54.1,
-        "split": 6.6
-      },
-      "knowledge": {
-        "benchlm": 53.3,
-        "huggingface": 68.5,
-        "composite": 60.9,
-        "split": 15.2
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "listed": "2026-04-22"
     },
     {
       "name": "Qwen3.5-122B-A10B",
@@ -7660,6 +7788,43 @@
       "first_seen": "2026-11-20"
     },
     {
+      "name": "MiMo-V2.5-Pro",
+      "names": [
+        "MiMo-V2.5-Pro",
+        "XiaomiMiMo/MiMo-V2.5-Pro"
+      ],
+      "reliability": {
+        "benchlm": 0.75,
+        "huggingface": 0.75
+      },
+      "sources_present": 2,
+      "coding": {
+        "benchlm": 51.5,
+        "huggingface": 68.1,
+        "composite": 59.8,
+        "split": 16.6
+      },
+      "reasoning": {
+        "benchlm": 50.1,
+        "huggingface": 57.4,
+        "composite": 53.75,
+        "split": 7.3
+      },
+      "knowledge": {
+        "benchlm": 52.8,
+        "huggingface": 68.5,
+        "composite": 60.65,
+        "split": 15.7
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "listed": "2026-04-22"
+    },
+    {
       "name": "Inkling-Small",
       "names": [
         "Inkling-Small",
@@ -7671,10 +7836,10 @@
       },
       "sources_present": 2,
       "coding": {
-        "benchlm": 49.5,
+        "benchlm": 49.6,
         "huggingface": 68.1,
-        "composite": 58.8,
-        "split": 18.6
+        "composite": 58.85,
+        "split": 18.5
       },
       "reasoning": {
         "benchlm": 44.7,
@@ -7689,10 +7854,10 @@
         "split": null
       },
       "math": {
-        "benchlm": 48.9,
+        "benchlm": 49,
         "huggingface": 95.5,
-        "composite": 72.2,
-        "split": 46.6
+        "composite": 72.25,
+        "split": 46.5
       },
       "price": {
         "id": "thinkingmachines/inkling-small",
@@ -7784,9 +7949,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 59.8,
+        "benchlm": 59.9,
         "huggingface": null,
-        "composite": 59.8,
+        "composite": 59.9,
         "split": null
       },
       "reasoning": {
@@ -7796,9 +7961,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 59.1,
+        "benchlm": 59.2,
         "huggingface": null,
-        "composite": 59.1,
+        "composite": 59.2,
         "split": null
       },
       "math": {
@@ -7826,9 +7991,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 59.8,
+        "benchlm": 59.9,
         "huggingface": null,
-        "composite": 59.8,
+        "composite": 59.9,
         "split": null
       },
       "reasoning": {
@@ -7838,9 +8003,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 59.1,
+        "benchlm": 59.2,
         "huggingface": null,
-        "composite": 59.1,
+        "composite": 59.2,
         "split": null
       },
       "math": {
@@ -7868,9 +8033,9 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 57.7,
+        "benchlm": 57.8,
         "huggingface": null,
-        "composite": 57.7,
+        "composite": 57.8,
         "split": null
       },
       "knowledge": {
@@ -7880,9 +8045,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 56.9,
+        "benchlm": 56.8,
         "huggingface": null,
-        "composite": 56.9,
+        "composite": 56.8,
         "split": null
       },
       "price": {
@@ -7974,21 +8139,21 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 58.1,
+        "benchlm": 58.2,
         "huggingface": null,
-        "composite": 58.1,
+        "composite": 58.2,
         "split": null
       },
       "reasoning": {
-        "benchlm": 57.4,
+        "benchlm": 57.5,
         "huggingface": null,
-        "composite": 57.4,
+        "composite": 57.5,
         "split": null
       },
       "knowledge": {
-        "benchlm": 58,
+        "benchlm": 58.1,
         "huggingface": null,
-        "composite": 58,
+        "composite": 58.1,
         "split": null
       },
       "math": {
@@ -8085,8 +8250,8 @@
       },
       "price": {
         "id": "z-ai/glm-5.1",
-        "input": 0.9394,
-        "output": 2.9524,
+        "input": 1.4,
+        "output": 4.4,
         "free_route": false
       },
       "listed": "2026-04-07"
@@ -8128,8 +8293,8 @@
       },
       "price": {
         "id": "inclusionai/ling-3.1-flash",
-        "input": 0.3,
-        "output": 0.9,
+        "input": 0.075,
+        "output": 0.225,
         "free_route": false
       },
       "listed": "2026-10-02",
@@ -8199,9 +8364,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 55.1,
+        "benchlm": 55.2,
         "huggingface": null,
-        "composite": 55.1,
+        "composite": 55.2,
         "split": null
       },
       "price": {
@@ -8402,9 +8567,9 @@
       },
       "sources_present": 2,
       "coding": {
-        "benchlm": 61.3,
+        "benchlm": 61.4,
         "huggingface": null,
-        "composite": 61.3,
+        "composite": 61.4,
         "split": null
       },
       "reasoning": {
@@ -8505,6 +8670,49 @@
       }
     },
     {
+      "name": "Mistral Large 4",
+      "names": [
+        "Mistral Large 4"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 61.5,
+        "huggingface": null,
+        "composite": 61.5,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 55.9,
+        "huggingface": null,
+        "composite": 55.9,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 47.4,
+        "huggingface": null,
+        "composite": 47.4,
+        "split": null
+      },
+      "math": {
+        "benchlm": 54.7,
+        "huggingface": null,
+        "composite": 54.7,
+        "split": null
+      },
+      "price": {
+        "id": "mistralai/mistral-large-4-0",
+        "input": 0.7,
+        "output": 2.1,
+        "free_route": false
+      },
+      "listed": "2026-10-06",
+      "first_seen": "2026-10-07"
+    },
+    {
       "name": "deepseek-ai/DeepSeek-V2-Chat",
       "names": [
         "deepseek-ai/DeepSeek-V2-Chat"
@@ -8538,49 +8746,6 @@
         "composite": null,
         "split": null
       }
-    },
-    {
-      "name": "Mistral Large 4",
-      "names": [
-        "Mistral Large 4"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 61.3,
-        "huggingface": null,
-        "composite": 61.3,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 55.8,
-        "huggingface": null,
-        "composite": 55.8,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 47.4,
-        "huggingface": null,
-        "composite": 47.4,
-        "split": null
-      },
-      "math": {
-        "benchlm": 54.7,
-        "huggingface": null,
-        "composite": 54.7,
-        "split": null
-      },
-      "price": {
-        "id": "mistralai/mistral-large-4-0",
-        "input": 0.7,
-        "output": 2.1,
-        "free_route": false
-      },
-      "listed": "2026-10-06",
-      "first_seen": "2026-10-07"
     },
     {
       "name": "Qwen3.6-35B-A3B",
@@ -8636,9 +8801,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 50.7,
+        "benchlm": 50.6,
         "huggingface": null,
-        "composite": 50.7,
+        "composite": 50.6,
         "split": null
       },
       "reasoning": {
@@ -8648,9 +8813,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 58.7,
+        "benchlm": 58.8,
         "huggingface": null,
-        "composite": 58.7,
+        "composite": 58.8,
         "split": null
       },
       "math": {
@@ -8786,9 +8951,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 53.8,
+        "benchlm": 53.6,
         "huggingface": null,
-        "composite": 53.8,
+        "composite": 53.6,
         "split": null
       },
       "reasoning": {
@@ -8798,21 +8963,21 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 51.2,
+        "benchlm": 50.9,
         "huggingface": null,
-        "composite": 51.2,
+        "composite": 50.9,
         "split": null
       },
       "math": {
-        "benchlm": 50.4,
+        "benchlm": 50.2,
         "huggingface": null,
-        "composite": 50.4,
+        "composite": 50.2,
         "split": null
       },
       "price": {
         "id": "thinkingmachines/inkling-2-mini",
-        "input": 0.06,
-        "output": 0.24,
+        "input": 0.075,
+        "output": 0.3,
         "free_route": false
       },
       "listed": "2026-11-21",
@@ -8855,8 +9020,8 @@
       },
       "price": {
         "id": "qwen/qwen3.8-27b",
-        "input": 0.04,
-        "output": 1.35,
+        "input": 0.035,
+        "output": 1.5,
         "free_route": false
       },
       "listed": "2026-08-14"
@@ -9021,21 +9186,21 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 52.1,
+        "benchlm": 52.2,
         "huggingface": null,
-        "composite": 52.1,
+        "composite": 52.2,
         "split": null
       },
       "reasoning": {
-        "benchlm": 52.1,
+        "benchlm": 52.2,
         "huggingface": null,
-        "composite": 52.1,
+        "composite": 52.2,
         "split": null
       },
       "knowledge": {
-        "benchlm": 56.1,
+        "benchlm": 56.3,
         "huggingface": null,
-        "composite": 56.1,
+        "composite": 56.3,
         "split": null
       },
       "math": {
@@ -9219,9 +9384,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 52.8,
+        "benchlm": 52.9,
         "huggingface": null,
-        "composite": 52.8,
+        "composite": 52.9,
         "split": null
       },
       "reasoning": {
@@ -9261,9 +9426,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 52.8,
+        "benchlm": 52.9,
         "huggingface": null,
-        "composite": 52.8,
+        "composite": 52.9,
         "split": null
       },
       "reasoning": {
@@ -9357,42 +9522,6 @@
       "first_seen": "2026-11-12"
     },
     {
-      "name": "Sage-A1.5",
-      "names": [
-        "Sage-A1.5"
-      ],
-      "reliability": {
-        "benchlm": 0.25,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 52.3,
-        "huggingface": null,
-        "composite": 52.3,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "first_seen": "2026-10-26"
-    },
-    {
       "name": "MiniMax M3",
       "names": [
         "MiniMax M3",
@@ -9410,9 +9539,9 @@
         "split": 18.2
       },
       "reasoning": {
-        "benchlm": 46.7,
+        "benchlm": 46.8,
         "huggingface": null,
-        "composite": 46.7,
+        "composite": 46.8,
         "split": null
       },
       "knowledge": {
@@ -9434,6 +9563,42 @@
         "free_route": false
       },
       "listed": "2026-05-31"
+    },
+    {
+      "name": "Sage-A1.5",
+      "names": [
+        "Sage-A1.5"
+      ],
+      "reliability": {
+        "benchlm": 0.25,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 52.2,
+        "huggingface": null,
+        "composite": 52.2,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "first_seen": "2026-10-26"
     },
     {
       "name": "MiMo-V2.5",
@@ -9508,6 +9673,48 @@
       }
     },
     {
+      "name": "Claude Sonnet 4.6",
+      "names": [
+        "Claude Sonnet 4.6"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 52.3,
+        "huggingface": null,
+        "composite": 52.3,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 52.7,
+        "huggingface": null,
+        "composite": 52.7,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 52.8,
+        "huggingface": null,
+        "composite": 52.8,
+        "split": null
+      },
+      "math": {
+        "benchlm": 49.7,
+        "huggingface": null,
+        "composite": 49.7,
+        "split": null
+      },
+      "price": {
+        "id": "anthropic/claude-sonnet-4.6",
+        "input": 3,
+        "output": 15,
+        "free_route": false
+      },
+      "listed": "2026-02-17"
+    },
+    {
       "name": "Qwen 3.6 Max (preview)",
       "names": [
         "Qwen 3.6 Max (preview)"
@@ -9577,48 +9784,6 @@
         "composite": null,
         "split": null
       }
-    },
-    {
-      "name": "Claude Sonnet 4.6",
-      "names": [
-        "Claude Sonnet 4.6"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 52.2,
-        "huggingface": null,
-        "composite": 52.2,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 52.7,
-        "huggingface": null,
-        "composite": 52.7,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 52.7,
-        "huggingface": null,
-        "composite": 52.7,
-        "split": null
-      },
-      "math": {
-        "benchlm": 49.7,
-        "huggingface": null,
-        "composite": 49.7,
-        "split": null
-      },
-      "price": {
-        "id": "anthropic/claude-sonnet-4.6",
-        "input": 3,
-        "output": 15,
-        "free_route": false
-      },
-      "listed": "2026-02-17"
     },
     {
       "name": "Gemini 3 Flash",
@@ -9722,21 +9887,21 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 52.1,
+        "benchlm": 52,
         "huggingface": null,
-        "composite": 52.1,
+        "composite": 52,
         "split": null
       },
       "math": {
-        "benchlm": 47.9,
+        "benchlm": 47.8,
         "huggingface": null,
-        "composite": 47.9,
+        "composite": 47.8,
         "split": null
       },
       "price": {
         "id": "qwen/qwen3.7-plus",
-        "input": 0.2208,
-        "output": 0.8808,
+        "input": 0.32,
+        "output": 1.28,
         "free_route": false
       },
       "listed": "2026-06-03"
@@ -9806,9 +9971,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 52.3,
+        "benchlm": 52.4,
         "huggingface": null,
-        "composite": 52.3,
+        "composite": 52.4,
         "split": null
       },
       "math": {
@@ -9849,9 +10014,9 @@
         "split": 13.9
       },
       "knowledge": {
-        "benchlm": 40.6,
+        "benchlm": 40.7,
         "huggingface": null,
-        "composite": 40.6,
+        "composite": 40.7,
         "split": null
       },
       "math": {
@@ -9867,6 +10032,42 @@
         "free_route": false
       },
       "listed": "2025-12-22"
+    },
+    {
+      "name": "Mistral Medium 3.5 128B",
+      "names": [
+        "Mistral Medium 3.5 128B",
+        "mistralai/Mistral-Medium-3.5-128B"
+      ],
+      "reliability": {
+        "benchlm": 0.5,
+        "huggingface": 0.25
+      },
+      "sources_present": 2,
+      "coding": {
+        "benchlm": 41.9,
+        "huggingface": 77.6,
+        "composite": 59.75,
+        "split": 35.7
+      },
+      "reasoning": {
+        "benchlm": 41.3,
+        "huggingface": null,
+        "composite": 41.3,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      }
     },
     {
       "name": "CohereLabs/c4ai-command-a-03-2025",
@@ -9949,9 +10150,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 48.6,
+        "benchlm": 48.7,
         "huggingface": null,
-        "composite": 48.6,
+        "composite": 48.7,
         "split": null
       },
       "reasoning": {
@@ -9961,9 +10162,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 55.8,
+        "benchlm": 55.9,
         "huggingface": null,
-        "composite": 55.8,
+        "composite": 55.9,
         "split": null
       },
       "math": {
@@ -9979,42 +10180,6 @@
         "free_route": false
       },
       "listed": "2026-06-12"
-    },
-    {
-      "name": "Mistral Medium 3.5 128B",
-      "names": [
-        "Mistral Medium 3.5 128B",
-        "mistralai/Mistral-Medium-3.5-128B"
-      ],
-      "reliability": {
-        "benchlm": 0.5,
-        "huggingface": 0.25
-      },
-      "sources_present": 2,
-      "coding": {
-        "benchlm": 41.5,
-        "huggingface": 77.6,
-        "composite": 59.55,
-        "split": 36.1
-      },
-      "reasoning": {
-        "benchlm": 40.4,
-        "huggingface": null,
-        "composite": 40.4,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      }
     },
     {
       "name": "Qwen/Qwen1.5-110B",
@@ -10187,9 +10352,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 49.2,
+        "benchlm": 49.3,
         "huggingface": null,
-        "composite": 49.2,
+        "composite": 49.3,
         "split": null
       }
     },
@@ -10317,9 +10482,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 47,
+        "benchlm": 46.9,
         "huggingface": null,
-        "composite": 47,
+        "composite": 46.9,
         "split": null
       },
       "reasoning": {
@@ -10335,9 +10500,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 48.1,
+        "benchlm": 47.9,
         "huggingface": null,
-        "composite": 48.1,
+        "composite": 47.9,
         "split": null
       },
       "price": {
@@ -10394,9 +10559,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 44.7,
+        "benchlm": 44.8,
         "huggingface": null,
-        "composite": 44.7,
+        "composite": 44.8,
         "split": null
       },
       "reasoning": {
@@ -10442,15 +10607,15 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 46.6,
+        "benchlm": 46.7,
         "huggingface": null,
-        "composite": 46.6,
+        "composite": 46.7,
         "split": null
       },
       "knowledge": {
-        "benchlm": 48.2,
+        "benchlm": 48.3,
         "huggingface": null,
-        "composite": 48.2,
+        "composite": 48.3,
         "split": null
       },
       "math": {
@@ -10746,9 +10911,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 44.9,
+        "benchlm": 44.8,
         "huggingface": null,
-        "composite": 44.9,
+        "composite": 44.8,
         "split": null
       },
       "math": {
@@ -10881,6 +11046,48 @@
       "listed": "2026-07-23"
     },
     {
+      "name": "Gemini 3.5 Flash-Lite",
+      "names": [
+        "Gemini 3.5 Flash-Lite"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 46,
+        "huggingface": null,
+        "composite": 46,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 48.3,
+        "huggingface": null,
+        "composite": 48.3,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 50.6,
+        "huggingface": null,
+        "composite": 50.6,
+        "split": null
+      },
+      "math": {
+        "benchlm": 42.2,
+        "huggingface": null,
+        "composite": 42.2,
+        "split": null
+      },
+      "price": {
+        "id": "google/gemini-3.5-flash-lite",
+        "input": 0.3,
+        "output": 2.5,
+        "free_route": false
+      },
+      "listed": "2026-07-21"
+    },
+    {
       "name": "GPT-5.1-Codex-Max",
       "names": [
         "GPT-5.1-Codex-Max"
@@ -10924,46 +11131,40 @@
       "first_seen": "2026-11-20"
     },
     {
-      "name": "Gemini 3.5 Flash-Lite",
+      "name": "Nemotron 3.5 Super VL 120B A12B",
       "names": [
-        "Gemini 3.5 Flash-Lite"
+        "Nemotron 3.5 Super VL 120B A12B"
       ],
       "reliability": {
-        "benchlm": 1.0,
+        "benchlm": 0.5,
         "huggingface": 0.0
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 45.9,
+        "benchlm": 46.4,
         "huggingface": null,
-        "composite": 45.9,
+        "composite": 46.4,
         "split": null
       },
       "reasoning": {
-        "benchlm": 48.2,
+        "benchlm": null,
         "huggingface": null,
-        "composite": 48.2,
+        "composite": null,
         "split": null
       },
       "knowledge": {
-        "benchlm": 50.6,
+        "benchlm": 46.1,
         "huggingface": null,
-        "composite": 50.6,
+        "composite": 46.1,
         "split": null
       },
       "math": {
-        "benchlm": 42.1,
+        "benchlm": null,
         "huggingface": null,
-        "composite": 42.1,
+        "composite": null,
         "split": null
       },
-      "price": {
-        "id": "google/gemini-3.5-flash-lite",
-        "input": 0.3,
-        "output": 2.5,
-        "free_route": false
-      },
-      "listed": "2026-07-21"
+      "first_seen": "2026-10-26"
     },
     {
       "name": "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
@@ -11105,42 +11306,6 @@
         "composite": null,
         "split": null
       }
-    },
-    {
-      "name": "Nemotron 3.5 Super VL 120B A12B",
-      "names": [
-        "Nemotron 3.5 Super VL 120B A12B"
-      ],
-      "reliability": {
-        "benchlm": 0.5,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 46.1,
-        "huggingface": null,
-        "composite": 46.1,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 45.6,
-        "huggingface": null,
-        "composite": 45.6,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "first_seen": "2026-10-26"
     },
     {
       "name": "microsoft/Phi-3-mini-4k-instruct",
@@ -11383,9 +11548,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 43.5,
+        "benchlm": 43.6,
         "huggingface": null,
-        "composite": 43.5,
+        "composite": 43.6,
         "split": null
       },
       "math": {
@@ -11431,6 +11596,42 @@
       }
     },
     {
+      "name": "Gemini 2.5 Flash",
+      "names": [
+        "Gemini 2.5 Flash"
+      ],
+      "reliability": {
+        "benchlm": 0.75,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 40.6,
+        "huggingface": null,
+        "composite": 40.6,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 43.9,
+        "huggingface": null,
+        "composite": 43.9,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 50.5,
+        "huggingface": null,
+        "composite": 50.5,
+        "split": null
+      },
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "listed": "2025-06-17"
+    },
+    {
       "name": "Qwen/Qwen2.5-7B",
       "names": [
         "Qwen/Qwen2.5-7B"
@@ -11467,42 +11668,6 @@
       "listed": "2024-10-16"
     },
     {
-      "name": "Gemini 2.5 Flash",
-      "names": [
-        "Gemini 2.5 Flash"
-      ],
-      "reliability": {
-        "benchlm": 0.75,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 40.5,
-        "huggingface": null,
-        "composite": 40.5,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 43.8,
-        "huggingface": null,
-        "composite": 43.8,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 50.5,
-        "huggingface": null,
-        "composite": 50.5,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "listed": "2025-06-17"
-    },
-    {
       "name": "Grok 4.1 Fast (Reasoning)",
       "names": [
         "Grok 4.1 Fast (Reasoning)"
@@ -11519,9 +11684,9 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 44.8,
+        "benchlm": 44.9,
         "huggingface": null,
-        "composite": 44.8,
+        "composite": 44.9,
         "split": null
       },
       "knowledge": {
@@ -11610,8 +11775,8 @@
       },
       "price": {
         "id": "deepseek/deepseek-chat",
-        "input": 0.32,
-        "output": 0.89,
+        "input": 0.2574,
+        "output": 1.0287,
         "free_route": false
       },
       "listed": "2024-12-26"
@@ -11645,9 +11810,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 41.2,
+        "benchlm": 41.3,
         "huggingface": null,
-        "composite": 41.2,
+        "composite": 41.3,
         "split": null
       },
       "price": {
@@ -11687,9 +11852,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 41.2,
+        "benchlm": 41.3,
         "huggingface": null,
-        "composite": 41.2,
+        "composite": 41.3,
         "split": null
       },
       "first_seen": "2026-11-20"
@@ -11748,9 +11913,9 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 45,
+        "benchlm": 45.1,
         "huggingface": null,
-        "composite": 45,
+        "composite": 45.1,
         "split": null
       },
       "knowledge": {
@@ -12095,9 +12260,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 39.1,
+        "benchlm": 39,
         "huggingface": null,
-        "composite": 39.1,
+        "composite": 39,
         "split": null
       },
       "math": {
@@ -12160,9 +12325,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 42.6,
+        "benchlm": 42.7,
         "huggingface": null,
-        "composite": 42.6,
+        "composite": 42.7,
         "split": null
       },
       "reasoning": {
@@ -12250,9 +12415,9 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 46.1,
+        "benchlm": 46.2,
         "huggingface": null,
-        "composite": 46.1,
+        "composite": 46.2,
         "split": null
       },
       "knowledge": {
@@ -12419,6 +12584,48 @@
       }
     },
     {
+      "name": "Gemini 2.5 Pro",
+      "names": [
+        "Gemini 2.5 Pro"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 43.3,
+        "huggingface": null,
+        "composite": 43.3,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 41.8,
+        "huggingface": null,
+        "composite": 41.8,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 41.5,
+        "huggingface": null,
+        "composite": 41.5,
+        "split": null
+      },
+      "math": {
+        "benchlm": 39.9,
+        "huggingface": null,
+        "composite": 39.9,
+        "split": null
+      },
+      "price": {
+        "id": "google/gemini-2.5-pro-preview",
+        "input": 1.25,
+        "output": 10,
+        "free_route": false
+      },
+      "listed": "2025-06-05"
+    },
+    {
       "name": "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
       "names": [
         "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct"
@@ -12452,48 +12659,6 @@
         "composite": null,
         "split": null
       }
-    },
-    {
-      "name": "Gemini 2.5 Pro",
-      "names": [
-        "Gemini 2.5 Pro"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 43.3,
-        "huggingface": null,
-        "composite": 43.3,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 41.8,
-        "huggingface": null,
-        "composite": 41.8,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 41.4,
-        "huggingface": null,
-        "composite": 41.4,
-        "split": null
-      },
-      "math": {
-        "benchlm": 39.9,
-        "huggingface": null,
-        "composite": 39.9,
-        "split": null
-      },
-      "price": {
-        "id": "google/gemini-2.5-pro-preview",
-        "input": 1.25,
-        "output": 10,
-        "free_route": false
-      },
-      "listed": "2025-06-05"
     },
     {
       "name": "Grok 4.1 Fast",
@@ -12665,9 +12830,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 41,
+        "benchlm": 41.1,
         "huggingface": null,
-        "composite": 41,
+        "composite": 41.1,
         "split": null
       },
       "first_seen": "2026-11-20"
@@ -12708,49 +12873,6 @@
       }
     },
     {
-      "name": "Qwen3.7 Flash",
-      "names": [
-        "Qwen3.7 Flash"
-      ],
-      "reliability": {
-        "benchlm": 0.5,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 44.4,
-        "huggingface": null,
-        "composite": 44.4,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "math": {
-        "benchlm": 37.4,
-        "huggingface": null,
-        "composite": 37.4,
-        "split": null
-      },
-      "price": {
-        "id": "qwen/qwen3.7-flash",
-        "input": 0.03,
-        "output": 0.13,
-        "free_route": false
-      },
-      "listed": "2026-07-27",
-      "first_seen": "2026-10-26"
-    },
-    {
       "name": "TIGER-Lab/MAmmoTH2-7B-Plus",
       "names": [
         "TIGER-Lab/MAmmoTH2-7B-Plus"
@@ -12784,6 +12906,49 @@
         "composite": null,
         "split": null
       }
+    },
+    {
+      "name": "Qwen3.7 Flash",
+      "names": [
+        "Qwen3.7 Flash"
+      ],
+      "reliability": {
+        "benchlm": 0.5,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 44.3,
+        "huggingface": null,
+        "composite": 44.3,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "math": {
+        "benchlm": 37.3,
+        "huggingface": null,
+        "composite": 37.3,
+        "split": null
+      },
+      "price": {
+        "id": "qwen/qwen3.7-flash",
+        "input": 0.03,
+        "output": 0.13,
+        "free_route": false
+      },
+      "listed": "2026-07-27",
+      "first_seen": "2026-10-26"
     },
     {
       "name": "ibm-granite/granite-4.1-3b",
@@ -12955,9 +13120,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 38.6,
+        "benchlm": 38.7,
         "huggingface": null,
-        "composite": 38.6,
+        "composite": 38.7,
         "split": null
       },
       "price": {
@@ -13186,8 +13351,8 @@
       },
       "price": {
         "id": "deepseek/deepseek-v3.2",
-        "input": 0.28,
-        "output": 0.42,
+        "input": 0.26,
+        "output": 0.38,
         "free_route": false
       },
       "listed": "2025-12-01"
@@ -13475,9 +13640,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 35.2,
+        "benchlm": 35.3,
         "huggingface": null,
-        "composite": 35.2,
+        "composite": 35.3,
         "split": null
       },
       "price": {
@@ -13511,9 +13676,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 37.9,
+        "benchlm": 38,
         "huggingface": null,
-        "composite": 37.9,
+        "composite": 38,
         "split": null
       },
       "math": {
@@ -13854,9 +14019,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 36.4,
+        "benchlm": 36.3,
         "huggingface": null,
-        "composite": 36.4,
+        "composite": 36.3,
         "split": null
       },
       "reasoning": {
@@ -13866,9 +14031,9 @@
         "split": null
       },
       "knowledge": {
-        "benchlm": 37.4,
+        "benchlm": 37.3,
         "huggingface": null,
-        "composite": 37.4,
+        "composite": 37.3,
         "split": null
       },
       "math": {
@@ -13982,9 +14147,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 35.2,
+        "benchlm": 35.1,
         "huggingface": null,
-        "composite": 35.2,
+        "composite": 35.1,
         "split": null
       },
       "reasoning": {
@@ -14000,12 +14165,54 @@
         "split": null
       },
       "math": {
-        "benchlm": 37.8,
+        "benchlm": 37.7,
         "huggingface": null,
-        "composite": 37.8,
+        "composite": 37.7,
         "split": null
       },
       "first_seen": "2026-11-19"
+    },
+    {
+      "name": "Gemma 4 26B A4B",
+      "names": [
+        "Gemma 4 26B A4B"
+      ],
+      "reliability": {
+        "benchlm": 1.0,
+        "huggingface": 0.0
+      },
+      "sources_present": 1,
+      "coding": {
+        "benchlm": 33.1,
+        "huggingface": null,
+        "composite": 33.1,
+        "split": null
+      },
+      "reasoning": {
+        "benchlm": 35.8,
+        "huggingface": null,
+        "composite": 35.8,
+        "split": null
+      },
+      "knowledge": {
+        "benchlm": 38.2,
+        "huggingface": null,
+        "composite": 38.2,
+        "split": null
+      },
+      "math": {
+        "benchlm": 35.5,
+        "huggingface": null,
+        "composite": 35.5,
+        "split": null
+      },
+      "price": {
+        "id": "google/gemma-4-26b-a4b-it",
+        "input": 0.09,
+        "output": 0.27,
+        "free_route": true
+      },
+      "listed": "2026-04-03"
     },
     {
       "name": "LFM2.5-8B-A1B",
@@ -14036,54 +14243,48 @@
         "split": null
       },
       "math": {
-        "benchlm": 35.7,
+        "benchlm": 35.6,
         "huggingface": null,
-        "composite": 35.7,
+        "composite": 35.6,
         "split": null
       },
       "first_seen": "2026-11-12"
     },
     {
-      "name": "Gemma 4 26B A4B",
+      "name": "Trinity-Large-Thinking",
       "names": [
-        "Gemma 4 26B A4B"
+        "Trinity-Large-Thinking"
       ],
       "reliability": {
-        "benchlm": 1.0,
+        "benchlm": 0.5,
         "huggingface": 0.0
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 33.1,
+        "benchlm": null,
         "huggingface": null,
-        "composite": 33.1,
+        "composite": null,
         "split": null
       },
       "reasoning": {
-        "benchlm": 35.7,
-        "huggingface": null,
-        "composite": 35.7,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 38.2,
-        "huggingface": null,
-        "composite": 38.2,
-        "split": null
-      },
-      "math": {
         "benchlm": 35.5,
         "huggingface": null,
         "composite": 35.5,
         "split": null
       },
-      "price": {
-        "id": "google/gemma-4-26b-a4b-it",
-        "input": 0.0675,
-        "output": 0.2025,
-        "free_route": true
+      "knowledge": {
+        "benchlm": 35.5,
+        "huggingface": null,
+        "composite": 35.5,
+        "split": null
       },
-      "listed": "2026-04-03"
+      "math": {
+        "benchlm": null,
+        "huggingface": null,
+        "composite": null,
+        "split": null
+      },
+      "first_seen": "2026-11-22"
     },
     {
       "name": "meta-llama/Meta-Llama-3-8B",
@@ -14119,42 +14320,6 @@
         "composite": null,
         "split": null
       }
-    },
-    {
-      "name": "Trinity-Large-Thinking",
-      "names": [
-        "Trinity-Large-Thinking"
-      ],
-      "reliability": {
-        "benchlm": 0.5,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 35.4,
-        "huggingface": null,
-        "composite": 35.4,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 35.4,
-        "huggingface": null,
-        "composite": 35.4,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "first_seen": "2026-11-22"
     },
     {
       "name": "deepseek-ai/deepseek-math-7b-instruct",
@@ -14311,9 +14476,9 @@
       },
       "sources_present": 1,
       "coding": {
-        "benchlm": 36.6,
+        "benchlm": 36.7,
         "huggingface": null,
-        "composite": 36.6,
+        "composite": 36.7,
         "split": null
       },
       "reasoning": {
@@ -14329,9 +14494,9 @@
         "split": null
       },
       "math": {
-        "benchlm": 34,
+        "benchlm": 34.1,
         "huggingface": null,
-        "composite": 34,
+        "composite": 34.1,
         "split": null
       },
       "first_seen": "2026-10-29"
@@ -14443,84 +14608,6 @@
       }
     },
     {
-      "name": "Claude Haiku 4.5",
-      "names": [
-        "Claude Haiku 4.5"
-      ],
-      "reliability": {
-        "benchlm": 0.5,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 31.5,
-        "huggingface": null,
-        "composite": 31.5,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 37.1,
-        "huggingface": null,
-        "composite": 37.1,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "price": {
-        "id": "anthropic/claude-haiku-4.5",
-        "input": 1,
-        "output": 5,
-        "free_route": false
-      },
-      "listed": "2025-10-15"
-    },
-    {
-      "name": "Claude Haiku 4.5 Thinking",
-      "names": [
-        "Claude Haiku 4.5 Thinking"
-      ],
-      "reliability": {
-        "benchlm": 0.5,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 31.5,
-        "huggingface": null,
-        "composite": 31.5,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 37.1,
-        "huggingface": null,
-        "composite": 37.1,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "first_seen": "2026-11-20"
-    },
-    {
       "name": "CohereLabs/c4ai-command-r-plus-08-2024",
       "names": [
         "CohereLabs/c4ai-command-r-plus-08-2024"
@@ -14572,15 +14659,15 @@
         "split": null
       },
       "reasoning": {
-        "benchlm": 35.8,
+        "benchlm": 35.7,
         "huggingface": null,
-        "composite": 35.8,
+        "composite": 35.7,
         "split": null
       },
       "knowledge": {
-        "benchlm": 36.6,
+        "benchlm": 36.5,
         "huggingface": null,
-        "composite": 36.6,
+        "composite": 36.5,
         "split": null
       },
       "math": {
@@ -14591,8 +14678,8 @@
       },
       "price": {
         "id": "qwen/qwen3.5-35b-a3b",
-        "input": 0.14,
-        "output": 1,
+        "input": 0.065,
+        "output": 0.75,
         "free_route": false
       },
       "listed": "2026-02-25"
@@ -14669,41 +14756,6 @@
       }
     },
     {
-      "name": "Gemma 4 E4B",
-      "names": [
-        "Gemma 4 E4B"
-      ],
-      "reliability": {
-        "benchlm": 0.25,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 33.6,
-        "huggingface": null,
-        "composite": 33.6,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      },
-      "math": {
-        "benchlm": null,
-        "huggingface": null,
-        "composite": null,
-        "split": null
-      }
-    },
-    {
       "name": "internlm/internlm2-math-plus-7b",
       "names": [
         "internlm/internlm2-math-plus-7b"
@@ -14737,48 +14789,6 @@
         "composite": null,
         "split": null
       }
-    },
-    {
-      "name": "Gemma 3 27B",
-      "names": [
-        "Gemma 3 27B"
-      ],
-      "reliability": {
-        "benchlm": 1.0,
-        "huggingface": 0.0
-      },
-      "sources_present": 1,
-      "coding": {
-        "benchlm": 28.4,
-        "huggingface": null,
-        "composite": 28.4,
-        "split": null
-      },
-      "reasoning": {
-        "benchlm": 36.2,
-        "huggingface": null,
-        "composite": 36.2,
-        "split": null
-      },
-      "knowledge": {
-        "benchlm": 35.9,
-        "huggingface": null,
-        "composite": 35.9,
-        "split": null
-      },
-      "math": {
-        "benchlm": 33.2,
-        "huggingface": null,
-        "composite": 33.2,
-        "split": null
-      },
-      "price": {
-        "id": "google/gemma-3-27b-it",
-        "input": 0.08,
-        "output": 0.16,
-        "free_route": false
-      },
-      "listed": "2025-03-12"
     },
     {
       "name": "LiquidAI/LFM2-8B-A1B",
@@ -15996,17 +16006,24 @@
     }
   ],
   "latest": {
-    "name": "Muse Ember 1.1",
-    "date": "2026-12-12",
+    "name": "GPT-6.3 Astra",
+    "date": "2026-12-17",
     "kind": "arrived"
   },
   "releases": [
     {
-      "name": "GPT-6.3 Astra",
-      "id": "openai/gpt-6.3-astra",
-      "listed": "2026-12-11",
-      "input": 8,
-      "output": 40
+      "name": "Lyria 4",
+      "id": "google/lyria-4",
+      "listed": "2026-12-15",
+      "input": 0,
+      "output": 0
+    },
+    {
+      "name": "Juice 1",
+      "id": "juice/juice-1",
+      "listed": "2026-12-15",
+      "input": 3.2,
+      "output": 17.6
     },
     {
       "name": "Nano Banana 3",
@@ -16019,22 +16036,8 @@
       "name": "Qwen4 35B A3B (TEE)",
       "id": "qwen/qwen4-35b-a3b:tee",
       "listed": "2026-12-04",
-      "input": 0.039,
-      "output": 0.29
-    },
-    {
-      "name": "MiniMax M4",
-      "id": "minimax/minimax-m4",
-      "listed": "2026-12-03",
-      "input": 0.8,
-      "output": 3.1
-    },
-    {
-      "name": "Amazon Ergo (TEE)",
-      "id": "amazon/ergo-1.0:tee",
-      "listed": "2026-12-01",
-      "input": 0.765,
-      "output": 2.385
+      "input": 0.029,
+      "output": 0.175
     }
   ]
 }
